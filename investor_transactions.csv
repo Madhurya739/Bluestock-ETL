@@ -1,0 +1,1024 @@
+investor_id,date,amfi_code,transaction_type,Amount,state,city,city_tier,age_group,gender,annual_income_lakh,payment_mode,kyc_status
+INV003436,2024-01-01,118634,SIP,1102,Maharashtra,Mumbai,T30,36-45,Female,54.4,Cheque,Pending
+INV004691,2024-01-01,119094,Lumpsum,8682,Delhi,Noida,T30,26-35,Male,14.5,Net Banking,Pending
+INV002893,2024-01-01,120843,SIP,8472,Telangana,Hyderabad,T30,56+,Male,69.4,UPI,Pending
+INV002885,2024-01-01,148567,Lumpsum,430566,Delhi,Gurugram,T30,26-35,Male,23.4,Cheque,Pending
+INV004648,2024-01-01,118634,SIP,17860,Maharashtra,Pune,T30,36-45,Male,54.3,Mandate,Pending
+INV001156,2024-02-01,120843,SIP,28986,Madhya Pradesh,Indore,T30,56+,Female,58.8,Cheque,Pending
+INV003821,2024-02-01,119092,SIP,7584,Delhi,Noida,T30,18-25,Female,6.4,UPI,Pending
+INV002621,2024-02-01,148567,SIP,401,Uttar Pradesh,Agra,B30,26-35,Female,22.6,UPI,Pending
+INV002888,2024-03-01,100025,Redemption,259110,Rajasthan,Udaipur,B30,26-35,Male,9.2,Net Banking,Pending
+INV001769,2024-03-01,120506,SIP,889,Punjab,Chandigarh,T30,18-25,Male,7.4,Cheque,Pending
+INV004581,2024-03-01,120505,SIP,2292,Gujarat,Surat,T30,26-35,Male,14.7,Cheque,Pending
+INV004562,2024-03-01,149324,SIP,963,Telangana,Hyderabad,T30,26-35,Female,19.0,Cheque,Pending
+INV004733,2024-03-01,102885,SIP,7080,Telangana,Hyderabad,T30,18-25,Male,5.4,Net Banking,Pending
+INV004867,2024-03-01,120506,SIP,3082,Karnataka,Bangalore,T30,18-25,Male,7.3,UPI,Pending
+INV003705,2024-04-01,120506,SIP,57004,Telangana,Hyderabad,T30,26-35,Male,8.0,UPI,Pending
+INV003500,2024-04-01,120505,SIP,2007,Maharashtra,Mumbai,T30,26-35,Male,15.5,Mandate,Pending
+INV003240,2024-04-01,101206,SIP,6686,Haryana,Gurugram,T30,26-35,Male,21.7,Net Banking,Pending
+INV000663,2024-04-01,148568,SIP,558,Haryana,Gurugram,T30,26-35,Female,13.8,Mandate,Pending
+INV004257,2024-05-01,119094,Redemption,301471,Telangana,Hyderabad,T30,36-45,Male,22.0,Mandate,Pending
+INV001269,2024-05-01,100033,Lumpsum,432672,Maharashtra,Mumbai,T30,26-35,Male,14.4,UPI,Pending
+INV000461,2024-05-01,125498,SIP,10676,Punjab,Chandigarh,T30,36-45,Male,26.9,Net Banking,Pending
+INV002530,2024-05-01,119093,SIP,13177,Telangana,Hyderabad,T30,36-45,Male,53.9,Cheque,Pending
+INV002796,2024-06-01,101207,Lumpsum,115644,Telangana,Hyderabad,T30,36-45,Male,48.8,UPI,Pending
+INV001304,2024-06-01,125497,SIP,5514,Gujarat,Ahmedabad,T30,26-35,Male,21.8,Cheque,Pending
+INV001283,2024-06-01,119599,Lumpsum,33527,Telangana,Hyderabad,T30,18-25,Male,4.6,Cheque,Pending
+INV002776,2024-06-01,101207,SIP,989,Tamil Nadu,Coimbatore,B30,18-25,Male,5.8,Net Banking,Pending
+INV000783,2024-06-01,148569,Lumpsum,60606,Gujarat,Ahmedabad,T30,46-55,Male,92.0,Cheque,Pending
+INV000126,2024-06-01,101207,Lumpsum,151709,Maharashtra,Mumbai,T30,26-35,Male,19.4,Mandate,Pending
+INV000960,2024-06-01,120507,SIP,12641,West Bengal,Kolkata,T30,46-55,Male,90.6,Cheque,Pending
+INV000104,2024-06-01,149322,SIP,29462,Madhya Pradesh,Indore,T30,26-35,Male,8.1,Cheque,Pending
+INV001476,2024-07-01,119092,SIP,10756,Rajasthan,Jaipur,T30,36-45,Male,38.1,Cheque,Pending
+INV003279,2024-07-01,119120,SIP,14432,Rajasthan,Jaipur,T30,46-55,Female,19.4,Net Banking,Pending
+INV001696,2024-08-01,120507,SIP,2285,West Bengal,Kolkata,T30,56+,Female,55.8,Net Banking,Pending
+INV003342,2024-08-01,119552,Redemption,189489,Tamil Nadu,Chennai,T30,56+,Male,32.8,UPI,Pending
+INV001011,2024-08-01,100033,SIP,2227,Madhya Pradesh,Bhopal,B30,26-35,Male,14.4,Net Banking,Pending
+INV004672,2024-09-01,102886,Lumpsum,443932,Rajasthan,Jaipur,T30,26-35,Male,23.9,Cheque,Pending
+INV000313,2024-09-01,119093,Lumpsum,92005,Tamil Nadu,Chennai,T30,18-25,Female,3.1,Mandate,Pending
+INV001480,2024-09-01,148567,SIP,12372,West Bengal,Kolkata,T30,18-25,Male,3.1,Net Banking,Pending
+INV001228,2024-09-01,118632,Redemption,199032,Karnataka,Bangalore,T30,36-45,Female,29.8,Mandate,Pending
+INV001778,2024-10-01,120843,SIP,13966,Maharashtra,Mumbai,T30,26-35,Male,9.7,Mandate,Pending
+INV003801,2024-10-01,125497,SIP,8589,Punjab,Chandigarh,T30,26-35,Male,17.8,UPI,Pending
+INV002416,2024-10-01,148569,Redemption,238540,Telangana,Hyderabad,T30,26-35,Female,15.2,Mandate,Pending
+INV004514,2024-10-01,102885,SIP,1657,Haryana,Faridabad,B30,46-55,Male,40.1,Cheque,Pending
+INV004339,2024-10-01,101208,SIP,3544,Uttar Pradesh,Lucknow,T30,26-35,Female,7.3,Net Banking,Pending
+INV001333,2024-10-01,148569,Lumpsum,78411,Haryana,Faridabad,B30,26-35,Female,19.0,Cheque,Pending
+INV003964,2024-10-01,148567,SIP,43989,Punjab,Chandigarh,T30,26-35,Male,16.7,Cheque,Pending
+INV000989,2024-11-01,120843,SIP,14264,Gujarat,Surat,T30,36-45,Male,16.1,UPI,Pending
+INV004223,2024-11-01,148569,SIP,412,Uttar Pradesh,Agra,B30,36-45,Female,49.3,Net Banking,Pending
+INV003423,2024-11-01,149324,SIP,6139,Delhi,Noida,T30,18-25,Female,3.2,Net Banking,Pending
+INV002594,2024-11-01,102887,Redemption,346681,Haryana,Gurugram,T30,26-35,Male,23.7,Net Banking,Pending
+INV002716,2024-12-01,119092,SIP,2347,Tamil Nadu,Chennai,T30,56+,Female,47.4,Mandate,Pending
+INV002045,2024-12-01,118632,Redemption,118396,Rajasthan,Jaipur,T30,18-25,Female,3.8,Net Banking,Pending
+INV000895,2024-12-01,149324,Lumpsum,441094,Rajasthan,Udaipur,B30,26-35,Male,19.5,UPI,Pending
+INV003222,2024-12-01,120842,SIP,3343,Punjab,Amritsar,B30,56+,Female,11.7,Cheque,Pending
+INV001507,2024-01-02,125498,SIP,1822,Uttar Pradesh,Lucknow,T30,26-35,Male,20.4,Cheque,Pending
+INV003794,2024-01-02,120507,Lumpsum,451815,Gujarat,Ahmedabad,T30,26-35,Male,22.1,Cheque,Pending
+INV001580,2024-01-02,102886,Lumpsum,154762,Punjab,Chandigarh,T30,26-35,Male,18.7,Mandate,Pending
+INV000781,2024-01-02,101208,SIP,16267,Delhi,Gurugram,T30,26-35,Male,6.8,UPI,Pending
+INV000652,2024-01-02,101207,Lumpsum,111379,Delhi,Gurugram,T30,26-35,Male,8.0,Cheque,Pending
+INV002343,2024-02-02,119598,SIP,1612,Punjab,Amritsar,B30,26-35,Male,22.1,Net Banking,Pending
+INV002139,2024-02-02,149323,Lumpsum,436205,Haryana,Gurugram,T30,36-45,Female,28.6,Net Banking,Pending
+INV004617,2024-02-02,119092,SIP,4686,Karnataka,Bangalore,T30,26-35,Male,22.1,Cheque,Pending
+INV004128,2024-02-02,119094,SIP,46742,Haryana,Faridabad,B30,18-25,Male,3.3,Cheque,Pending
+INV003228,2024-02-02,118632,SIP,2452,Madhya Pradesh,Bhopal,B30,26-35,Male,20.0,Net Banking,Pending
+INV001001,2024-02-02,120503,Redemption,400385,Madhya Pradesh,Indore,T30,26-35,Female,20.7,Cheque,Pending
+INV002130,2024-03-02,118635,Redemption,92351,Maharashtra,Pune,T30,46-55,Male,22.5,Cheque,Pending
+INV001891,2024-03-02,102886,SIP,7442,West Bengal,Kolkata,T30,26-35,Male,22.2,Cheque,Pending
+INV003517,2024-03-02,119552,SIP,5201,Gujarat,Ahmedabad,T30,26-35,Male,16.6,UPI,Pending
+INV000825,2024-03-02,149323,SIP,11062,Madhya Pradesh,Bhopal,B30,18-25,Female,5.5,Cheque,Pending
+INV004112,2024-03-02,148569,SIP,8494,Madhya Pradesh,Bhopal,B30,46-55,Male,30.0,Net Banking,Pending
+INV002459,2024-03-02,119094,SIP,2795,Rajasthan,Udaipur,B30,18-25,Female,5.2,UPI,Pending
+INV002762,2024-04-02,119552,SIP,13125,Rajasthan,Udaipur,B30,26-35,Female,21.9,UPI,Pending
+INV003396,2024-04-02,118636,SIP,5743,Karnataka,Mysore,B30,26-35,Male,23.4,UPI,Pending
+INV001087,2024-04-02,148568,SIP,7434,Rajasthan,Udaipur,B30,26-35,Female,20.6,Net Banking,Pending
+INV002186,2024-05-02,120843,SIP,868,Haryana,Faridabad,B30,18-25,Female,7.9,UPI,Pending
+INV002622,2024-05-02,119095,Lumpsum,41779,Karnataka,Mysore,B30,18-25,Female,4.0,UPI,Pending
+INV003716,2024-05-02,120507,SIP,2086,Uttar Pradesh,Kanpur,B30,36-45,Male,37.7,Cheque,Pending
+INV001485,2024-05-02,119552,SIP,2327,Rajasthan,Jaipur,T30,56+,Female,24.4,UPI,Pending
+INV003907,2024-05-02,120842,Redemption,342434,Gujarat,Surat,T30,46-55,Male,62.6,Mandate,Pending
+INV004181,2024-05-02,148568,SIP,54785,Uttar Pradesh,Lucknow,T30,26-35,Female,17.8,Cheque,Pending
+INV003321,2024-06-02,101208,SIP,2948,Karnataka,Bangalore,T30,46-55,Male,22.5,Mandate,Pending
+INV003844,2024-06-02,119552,Lumpsum,230863,Maharashtra,Nashik,B30,26-35,Female,15.9,Net Banking,Pending
+INV002611,2024-06-02,120503,Lumpsum,322513,West Bengal,Kolkata,T30,26-35,Male,21.5,Mandate,Pending
+INV001708,2024-06-02,120843,SIP,17226,Haryana,Faridabad,B30,18-25,Male,7.7,Mandate,Pending
+INV000196,2024-06-02,119120,Lumpsum,349242,Tamil Nadu,Chennai,T30,26-35,Male,17.9,Mandate,Pending
+INV002945,2024-07-02,120503,Lumpsum,299499,Maharashtra,Nashik,B30,26-35,Male,15.6,UPI,Pending
+INV001029,2024-07-02,120843,SIP,24147,Uttar Pradesh,Kanpur,B30,36-45,Male,44.2,UPI,Pending
+INV002459,2024-07-02,102887,SIP,1080,Rajasthan,Udaipur,B30,18-25,Female,5.2,Net Banking,Pending
+INV002052,2024-08-02,148568,SIP,59607,Uttar Pradesh,Lucknow,T30,36-45,Male,50.8,Net Banking,Pending
+INV003427,2024-08-02,119552,SIP,14346,West Bengal,Kolkata,T30,18-25,Male,4.4,Net Banking,Pending
+INV003714,2024-08-02,118635,Lumpsum,378580,Punjab,Chandigarh,T30,46-55,Female,52.9,Net Banking,Pending
+INV002956,2024-08-02,118632,SIP,1186,Gujarat,Surat,T30,36-45,Female,53.7,UPI,Pending
+INV002974,2024-08-02,119095,Lumpsum,508060,Telangana,Hyderabad,T30,26-35,Female,21.9,UPI,Pending
+INV004101,2024-09-02,118635,SIP,536,Telangana,Hyderabad,T30,46-55,Male,44.6,UPI,Pending
+INV001557,2024-09-02,148568,SIP,2013,Haryana,Gurugram,T30,26-35,Female,10.5,UPI,Pending
+INV003759,2024-09-02,120843,Redemption,242761,Haryana,Gurugram,T30,26-35,Male,6.1,Net Banking,Pending
+INV003492,2024-10-02,118636,SIP,2609,Gujarat,Ahmedabad,T30,36-45,Male,35.2,Cheque,Pending
+INV000343,2024-10-02,102886,Redemption,390881,Punjab,Chandigarh,T30,36-45,Male,28.5,Cheque,Pending
+INV000280,2024-10-02,149324,Redemption,105293,Punjab,Amritsar,B30,26-35,Female,22.9,Cheque,Pending
+INV002584,2024-10-02,148569,Redemption,449133,Tamil Nadu,Chennai,T30,36-45,Female,40.0,UPI,Pending
+INV003267,2024-11-02,125498,SIP,2216,Rajasthan,Udaipur,B30,36-45,Male,29.9,Net Banking,Pending
+INV004290,2024-12-02,120843,SIP,28249,Gujarat,Ahmedabad,T30,46-55,Male,41.9,UPI,Pending
+INV004126,2024-12-02,120507,SIP,43495,Delhi,Noida,T30,26-35,Female,14.7,UPI,Pending
+INV003079,2024-12-02,101206,SIP,6503,Gujarat,Surat,T30,26-35,Male,8.5,Mandate,Pending
+INV004460,2024-12-02,119095,SIP,2911,Haryana,Gurugram,T30,26-35,Male,24.7,Net Banking,Pending
+INV003593,2024-12-02,120507,SIP,41714,Karnataka,Bangalore,T30,26-35,Female,21.6,Net Banking,Pending
+INV003403,2024-01-03,101206,SIP,16812,Madhya Pradesh,Bhopal,B30,18-25,Male,6.3,Net Banking,Pending
+INV004071,2024-01-03,119095,SIP,59694,Gujarat,Ahmedabad,T30,36-45,Female,22.2,Cheque,Pending
+INV004876,2024-01-03,149324,SIP,23405,Karnataka,Bangalore,T30,18-25,Male,7.1,UPI,Pending
+INV003903,2024-01-03,102886,Lumpsum,501761,Karnataka,Mysore,B30,18-25,Female,6.6,Net Banking,Pending
+INV002283,2024-02-03,120844,Lumpsum,177346,Karnataka,Bangalore,T30,26-35,Female,14.5,Mandate,Pending
+INV003393,2024-02-03,149323,SIP,28898,Delhi,New Delhi,T30,26-35,Male,17.1,Net Banking,Pending
+INV003684,2024-02-03,118636,SIP,9535,Karnataka,Bangalore,T30,36-45,Male,42.9,Cheque,Pending
+INV000256,2024-02-03,102885,SIP,1989,Delhi,New Delhi,T30,36-45,Male,14.0,Mandate,Pending
+INV002915,2024-02-03,102887,SIP,4257,West Bengal,Kolkata,T30,18-25,Male,7.7,Mandate,Pending
+INV002543,2024-03-03,120843,Redemption,301263,Madhya Pradesh,Indore,T30,18-25,Female,7.7,Net Banking,Pending
+INV003407,2024-03-03,148568,SIP,2194,West Bengal,Kolkata,T30,26-35,Male,6.7,Mandate,Pending
+INV000694,2024-03-03,125498,Redemption,192133,Rajasthan,Jaipur,T30,46-55,Male,50.6,Mandate,Pending
+INV002540,2024-03-03,120843,SIP,5160,Uttar Pradesh,Agra,B30,26-35,Male,10.8,Cheque,Pending
+INV002348,2024-03-03,148568,Lumpsum,399107,Uttar Pradesh,Agra,B30,26-35,Male,13.4,Mandate,Pending
+INV001342,2024-04-03,149322,SIP,50588,West Bengal,Kolkata,T30,26-35,Female,15.5,Net Banking,Pending
+INV002111,2024-04-03,149322,SIP,2179,Telangana,Hyderabad,T30,36-45,Female,29.2,Cheque,Pending
+INV001674,2024-04-03,119598,Lumpsum,367102,Delhi,Noida,T30,26-35,Male,12.0,Cheque,Pending
+INV001521,2024-04-03,120843,SIP,2385,Haryana,Faridabad,B30,18-25,Male,4.9,Net Banking,Pending
+INV004669,2024-04-03,118635,Lumpsum,333774,Punjab,Chandigarh,T30,26-35,Male,8.6,Net Banking,Pending
+INV003781,2024-05-03,118635,Redemption,443034,Tamil Nadu,Coimbatore,B30,26-35,Male,15.8,Net Banking,Pending
+INV001422,2024-05-03,120842,SIP,910,Punjab,Amritsar,B30,36-45,Male,38.6,Cheque,Pending
+INV001885,2024-05-03,148569,SIP,2641,Karnataka,Bangalore,T30,26-35,Male,18.8,Cheque,Pending
+INV001662,2024-06-03,118632,Lumpsum,319464,Delhi,Gurugram,T30,36-45,Male,45.6,Mandate,Pending
+INV001245,2024-06-03,119095,SIP,16991,Haryana,Faridabad,B30,46-55,Female,44.0,UPI,Pending
+INV004896,2024-06-03,120505,SIP,902,Uttar Pradesh,Agra,B30,18-25,Female,3.5,Cheque,Pending
+INV003037,2024-07-03,120504,SIP,2923,Telangana,Hyderabad,T30,18-25,Female,7.6,Net Banking,Pending
+INV004826,2024-07-03,120842,Lumpsum,449780,Tamil Nadu,Coimbatore,B30,26-35,Male,14.7,Mandate,Pending
+INV002931,2024-07-03,120503,SIP,29042,Tamil Nadu,Coimbatore,B30,56+,Female,32.4,Net Banking,Pending
+INV000595,2024-07-03,120842,SIP,2306,Gujarat,Surat,T30,18-25,Male,7.6,Cheque,Pending
+INV000276,2024-08-03,118636,SIP,2098,Telangana,Hyderabad,T30,36-45,Female,38.3,Mandate,Pending
+INV003782,2024-08-03,119092,Lumpsum,432219,Tamil Nadu,Chennai,T30,36-45,Male,44.5,UPI,Pending
+INV003539,2024-08-03,118634,Lumpsum,152225,Rajasthan,Udaipur,B30,56+,Female,54.9,Cheque,Pending
+INV000281,2024-08-03,100033,Redemption,7967,Punjab,Chandigarh,T30,26-35,Male,20.5,Mandate,Pending
+INV001061,2024-08-03,102885,SIP,5567,Punjab,Amritsar,B30,18-25,Male,7.4,UPI,Pending
+INV004027,2024-08-03,100025,Lumpsum,439724,Punjab,Amritsar,B30,26-35,Male,8.7,UPI,Pending
+INV002302,2024-08-03,101208,SIP,2174,West Bengal,Kolkata,T30,26-35,Male,10.1,Cheque,Pending
+INV003068,2024-09-03,119599,SIP,15461,Delhi,New Delhi,T30,26-35,Male,11.6,Cheque,Pending
+INV001417,2024-09-03,102885,Lumpsum,279566,West Bengal,Kolkata,T30,36-45,Female,12.3,Cheque,Pending
+INV000274,2024-09-03,102886,SIP,16371,Uttar Pradesh,Kanpur,B30,26-35,Male,23.7,Net Banking,Pending
+INV001763,2024-09-03,148569,Redemption,43871,Uttar Pradesh,Lucknow,T30,46-55,Male,42.0,Cheque,Pending
+INV002467,2024-09-03,120503,SIP,50248,Punjab,Chandigarh,T30,36-45,Male,12.3,Mandate,Pending
+INV004252,2024-10-03,100033,Lumpsum,294297,Haryana,Faridabad,B30,36-45,Male,58.7,Mandate,Pending
+INV000281,2024-11-03,118636,Redemption,374732,Punjab,Chandigarh,T30,26-35,Male,20.5,UPI,Pending
+INV000148,2024-11-03,100033,SIP,7434,Telangana,Hyderabad,T30,18-25,Female,3.5,Cheque,Pending
+INV002740,2024-11-03,119092,Lumpsum,244916,Maharashtra,Mumbai,T30,26-35,Female,24.5,Mandate,Pending
+INV004692,2024-12-03,101206,Lumpsum,512632,Madhya Pradesh,Bhopal,B30,26-35,Male,11.6,Net Banking,Pending
+INV001421,2024-12-03,148567,SIP,5700,Telangana,Hyderabad,T30,26-35,Male,19.8,Mandate,Pending
+INV000698,2024-12-03,118632,SIP,882,Madhya Pradesh,Bhopal,B30,18-25,Male,7.1,Mandate,Pending
+INV003275,2024-12-03,120841,SIP,2858,Uttar Pradesh,Agra,B30,26-35,Female,8.1,Cheque,Pending
+INV000113,2024-12-03,119094,SIP,6566,Punjab,Chandigarh,T30,26-35,Female,7.3,Cheque,Pending
+INV003205,2024-12-03,100033,SIP,8287,Punjab,Chandigarh,T30,26-35,Female,16.1,Mandate,Pending
+INV000836,2024-12-03,101206,SIP,14554,Haryana,Gurugram,T30,26-35,Male,24.4,Cheque,Pending
+INV001701,2024-12-03,120507,SIP,14377,Karnataka,Mysore,B30,26-35,Female,24.4,UPI,Pending
+INV000675,2024-01-04,100016,Redemption,371165,Uttar Pradesh,Kanpur,B30,36-45,Male,27.9,Cheque,Pending
+INV003812,2024-01-04,118634,Redemption,373501,Haryana,Faridabad,B30,18-25,Female,3.6,Cheque,Pending
+INV004692,2024-01-04,120504,SIP,419,Madhya Pradesh,Bhopal,B30,26-35,Male,11.6,Cheque,Pending
+INV000968,2024-01-04,101208,Redemption,66515,Tamil Nadu,Chennai,T30,36-45,Female,37.1,UPI,Pending
+INV002369,2024-02-04,119092,SIP,29393,Madhya Pradesh,Bhopal,B30,36-45,Male,33.6,UPI,Pending
+INV003913,2024-02-04,120844,SIP,6600,Telangana,Hyderabad,T30,36-45,Male,51.7,Cheque,Pending
+INV002452,2024-02-04,120504,SIP,2533,Uttar Pradesh,Kanpur,B30,18-25,Male,5.1,Mandate,Pending
+INV002531,2024-02-04,120843,SIP,4368,Rajasthan,Udaipur,B30,36-45,Female,50.4,Net Banking,Pending
+INV000330,2024-02-04,119093,Redemption,185595,Madhya Pradesh,Bhopal,B30,26-35,Female,11.9,Net Banking,Pending
+INV002598,2024-03-04,120506,SIP,11171,Uttar Pradesh,Lucknow,T30,26-35,Male,14.6,Mandate,Pending
+INV004130,2024-03-04,120506,Redemption,14799,Punjab,Amritsar,B30,36-45,Male,57.9,Cheque,Pending
+INV003097,2024-04-04,149323,Lumpsum,412982,Punjab,Chandigarh,T30,26-35,Male,21.5,Cheque,Pending
+INV004547,2024-04-04,119599,SIP,563,Madhya Pradesh,Bhopal,B30,36-45,Female,42.8,Mandate,Pending
+INV004674,2024-04-04,119551,Redemption,309124,Madhya Pradesh,Bhopal,B30,56+,Male,76.8,Cheque,Pending
+INV001481,2024-05-04,120504,SIP,29931,Telangana,Hyderabad,T30,26-35,Male,23.4,UPI,Pending
+INV002795,2024-05-04,100033,SIP,3347,Maharashtra,Pune,T30,18-25,Female,4.5,Cheque,Pending
+INV000827,2024-05-04,125498,SIP,2412,Maharashtra,Pune,T30,36-45,Male,28.8,UPI,Pending
+INV000768,2024-05-04,148569,Lumpsum,44827,Delhi,Noida,T30,56+,Male,12.2,UPI,Pending
+INV003387,2024-05-04,118632,Lumpsum,261280,Gujarat,Ahmedabad,T30,36-45,Male,15.4,Net Banking,Pending
+INV000047,2024-05-04,119599,Redemption,86386,Haryana,Faridabad,B30,36-45,Male,23.6,UPI,Pending
+INV002276,2024-06-04,149323,Lumpsum,536754,Telangana,Hyderabad,T30,46-55,Male,88.0,Mandate,Pending
+INV003507,2024-06-04,148568,Redemption,198546,Karnataka,Bangalore,T30,26-35,Female,22.5,Cheque,Pending
+INV000390,2024-06-04,120504,SIP,47062,Karnataka,Bangalore,T30,26-35,Male,24.9,Net Banking,Pending
+INV000708,2024-06-04,119599,Lumpsum,157771,Delhi,Noida,T30,26-35,Female,13.5,Net Banking,Pending
+INV004843,2024-07-04,119094,SIP,2050,Haryana,Faridabad,B30,56+,Male,49.8,Cheque,Pending
+INV002188,2024-07-04,149323,SIP,2532,Rajasthan,Jaipur,T30,26-35,Male,19.1,UPI,Pending
+INV000238,2024-07-04,125497,SIP,59081,Telangana,Hyderabad,T30,36-45,Male,26.3,UPI,Pending
+INV002450,2024-07-04,120506,SIP,5285,West Bengal,Kolkata,T30,36-45,Female,14.5,UPI,Pending
+INV000825,2024-07-04,149323,SIP,2169,Madhya Pradesh,Bhopal,B30,18-25,Female,5.5,Cheque,Pending
+INV002958,2024-07-04,148568,Redemption,77888,Punjab,Amritsar,B30,26-35,Male,10.3,Net Banking,Pending
+INV000500,2024-07-04,119094,Lumpsum,210992,West Bengal,Kolkata,T30,26-35,Female,19.9,UPI,Pending
+INV002604,2024-08-04,101208,SIP,3328,Maharashtra,Mumbai,T30,36-45,Female,25.5,UPI,Pending
+INV004616,2024-08-04,119095,Lumpsum,345795,West Bengal,Kolkata,T30,26-35,Female,18.1,Mandate,Pending
+INV003134,2024-08-04,100033,Lumpsum,478597,Telangana,Hyderabad,T30,36-45,Female,41.3,Net Banking,Pending
+INV002590,2024-09-04,118635,SIP,13597,West Bengal,Kolkata,T30,36-45,Male,45.1,Net Banking,Pending
+INV003835,2024-09-04,120505,SIP,997,Delhi,Noida,T30,36-45,Female,58.3,UPI,Pending
+INV002404,2024-09-04,149323,SIP,43070,Madhya Pradesh,Bhopal,B30,18-25,Female,7.5,Cheque,Pending
+INV001320,2024-09-04,101208,Lumpsum,148438,Punjab,Amritsar,B30,36-45,Male,31.8,Net Banking,Pending
+INV003220,2024-09-04,102886,Lumpsum,224294,Madhya Pradesh,Bhopal,B30,26-35,Male,7.6,UPI,Pending
+INV004151,2024-09-04,118635,SIP,1733,Karnataka,Mysore,B30,26-35,Male,21.6,Cheque,Pending
+INV004969,2024-09-04,149324,SIP,13219,Karnataka,Bangalore,T30,36-45,Male,40.2,Cheque,Pending
+INV001789,2024-10-04,148568,Lumpsum,343120,Gujarat,Surat,T30,18-25,Male,4.4,UPI,Pending
+INV001982,2024-11-04,149323,SIP,27101,Karnataka,Mysore,B30,26-35,Male,14.9,UPI,Pending
+INV003862,2024-11-04,100033,SIP,1833,Madhya Pradesh,Indore,T30,26-35,Male,17.0,UPI,Pending
+INV002245,2024-11-04,125498,Lumpsum,318613,Karnataka,Mysore,B30,26-35,Female,24.6,Net Banking,Pending
+INV000765,2024-11-04,149322,SIP,1778,Telangana,Hyderabad,T30,18-25,Male,4.6,Cheque,Pending
+INV002920,2024-11-04,102887,Lumpsum,174387,Punjab,Chandigarh,T30,36-45,Male,19.5,Mandate,Pending
+INV004864,2024-11-04,102887,SIP,2126,Punjab,Amritsar,B30,26-35,Female,10.5,Mandate,Pending
+INV002953,2024-12-04,118636,SIP,5355,Tamil Nadu,Coimbatore,B30,46-55,Male,62.4,Mandate,Pending
+INV000446,2024-12-04,149323,SIP,5476,Rajasthan,Jaipur,T30,26-35,Female,23.8,Net Banking,Pending
+INV004694,2024-12-04,148569,Lumpsum,69708,Gujarat,Surat,T30,26-35,Male,9.9,UPI,Pending
+INV000025,2024-01-05,102886,SIP,13678,Haryana,Gurugram,T30,26-35,Male,11.5,Net Banking,Pending
+INV003567,2024-01-05,118632,SIP,8192,Tamil Nadu,Chennai,T30,46-55,Male,76.1,Net Banking,Pending
+INV002276,2024-01-05,148569,Lumpsum,415425,Telangana,Hyderabad,T30,46-55,Male,88.0,Net Banking,Pending
+INV000580,2024-01-05,118632,SIP,46989,Uttar Pradesh,Agra,B30,56+,Male,31.8,UPI,Pending
+INV004223,2024-01-05,118633,Lumpsum,501410,Uttar Pradesh,Agra,B30,36-45,Female,49.3,Net Banking,Pending
+INV002390,2024-02-05,101206,SIP,3301,Uttar Pradesh,Kanpur,B30,56+,Female,24.4,UPI,Pending
+INV001713,2024-02-05,120503,SIP,3575,Uttar Pradesh,Agra,B30,46-55,Male,61.5,Net Banking,Pending
+INV002240,2024-02-05,125498,Lumpsum,307784,Haryana,Faridabad,B30,26-35,Male,24.7,UPI,Pending
+INV001802,2024-02-05,149323,SIP,8134,Punjab,Chandigarh,T30,46-55,Male,77.7,Mandate,Pending
+INV003388,2024-02-05,120841,SIP,482,Haryana,Faridabad,B30,56+,Female,39.3,Net Banking,Pending
+INV001740,2024-02-05,101206,Lumpsum,102474,Uttar Pradesh,Kanpur,B30,36-45,Female,53.9,Net Banking,Pending
+INV002704,2024-02-05,120504,SIP,23542,Delhi,Noida,T30,36-45,Female,47.8,Mandate,Pending
+INV004962,2024-02-05,125498,SIP,11909,Uttar Pradesh,Agra,B30,18-25,Male,6.7,Net Banking,Pending
+INV000243,2024-03-05,119552,Lumpsum,502810,Punjab,Chandigarh,T30,26-35,Male,21.5,Mandate,Pending
+INV004148,2024-03-05,102886,Redemption,256671,Madhya Pradesh,Bhopal,B30,18-25,Male,5.1,Mandate,Pending
+INV002556,2024-03-05,120842,Lumpsum,308928,Delhi,Noida,T30,26-35,Male,8.1,UPI,Pending
+INV004701,2024-03-05,118635,SIP,5264,Haryana,Gurugram,T30,26-35,Male,7.3,Cheque,Pending
+INV000185,2024-04-05,119093,SIP,9973,Telangana,Hyderabad,T30,46-55,Male,50.3,Mandate,Pending
+INV002119,2024-04-05,101208,SIP,29435,Tamil Nadu,Coimbatore,B30,26-35,Female,11.8,Net Banking,Pending
+INV003352,2024-04-05,120844,SIP,7674,Maharashtra,Mumbai,T30,36-45,Male,59.3,Cheque,Pending
+INV004345,2024-04-05,149323,Lumpsum,30795,West Bengal,Kolkata,T30,36-45,Female,33.3,UPI,Pending
+INV002253,2024-04-05,120506,Redemption,334394,West Bengal,Kolkata,T30,46-55,Male,28.6,Mandate,Pending
+INV001815,2024-05-05,120844,SIP,1149,West Bengal,Kolkata,T30,26-35,Female,23.7,Net Banking,Pending
+INV003053,2024-05-05,119095,SIP,2804,Delhi,Gurugram,T30,46-55,Male,57.4,UPI,Pending
+INV004617,2024-05-05,119598,SIP,3391,Karnataka,Bangalore,T30,26-35,Male,22.1,Cheque,Pending
+INV001198,2024-05-05,148568,Lumpsum,271716,Maharashtra,Mumbai,T30,26-35,Female,20.4,Cheque,Pending
+INV000138,2024-06-05,119120,SIP,48903,Telangana,Hyderabad,T30,26-35,Male,24.7,Mandate,Pending
+INV002718,2024-06-05,118635,SIP,6507,Telangana,Hyderabad,T30,36-45,Male,15.6,Net Banking,Pending
+INV000158,2024-06-05,120507,Lumpsum,350783,Madhya Pradesh,Bhopal,B30,36-45,Male,26.1,Net Banking,Pending
+INV003537,2024-06-05,120841,SIP,14095,Punjab,Amritsar,B30,18-25,Male,3.7,Cheque,Pending
+INV004720,2024-06-05,119120,SIP,3478,Gujarat,Surat,T30,46-55,Female,95.7,UPI,Pending
+INV003750,2024-06-05,100033,SIP,5889,Uttar Pradesh,Kanpur,B30,26-35,Female,23.6,Cheque,Pending
+INV004783,2024-07-05,119552,Redemption,160547,Tamil Nadu,Coimbatore,B30,36-45,Male,39.0,Mandate,Pending
+INV000231,2024-07-05,101206,SIP,2770,Rajasthan,Udaipur,B30,26-35,Female,22.9,UPI,Pending
+INV002302,2024-07-05,148568,Lumpsum,516020,West Bengal,Kolkata,T30,26-35,Male,10.1,Net Banking,Pending
+INV000154,2024-07-05,149322,SIP,598,Haryana,Faridabad,B30,36-45,Male,51.3,Cheque,Pending
+INV003874,2024-07-05,102886,SIP,580,Punjab,Amritsar,B30,26-35,Female,16.5,Mandate,Pending
+INV001753,2024-08-05,125497,SIP,10127,Rajasthan,Jaipur,T30,26-35,Male,10.0,UPI,Pending
+INV001452,2024-08-05,120841,SIP,12361,Delhi,Gurugram,T30,26-35,Female,15.6,Net Banking,Pending
+INV002974,2024-08-05,101207,Lumpsum,161775,Telangana,Hyderabad,T30,26-35,Female,21.9,Cheque,Pending
+INV003360,2024-08-05,119093,SIP,467,Madhya Pradesh,Indore,T30,26-35,Female,19.5,Cheque,Pending
+INV003358,2024-09-05,119599,SIP,8330,Punjab,Amritsar,B30,26-35,Male,19.7,Cheque,Pending
+INV000466,2024-09-05,120842,SIP,1045,Haryana,Faridabad,B30,18-25,Male,4.4,UPI,Pending
+INV004704,2024-09-05,120507,SIP,6033,Delhi,New Delhi,T30,26-35,Male,23.1,UPI,Pending
+INV001777,2024-10-05,119095,SIP,1084,West Bengal,Kolkata,T30,18-25,Female,7.6,Mandate,Pending
+INV003005,2024-10-05,120506,Redemption,193869,Punjab,Amritsar,B30,26-35,Male,24.5,Mandate,Pending
+INV004110,2024-11-05,120843,SIP,6371,West Bengal,Kolkata,T30,18-25,Male,5.5,Net Banking,Pending
+INV004411,2024-11-05,148567,SIP,11058,Maharashtra,Mumbai,T30,26-35,Female,13.8,UPI,Pending
+INV000147,2024-11-05,148568,SIP,2062,Rajasthan,Jaipur,T30,26-35,Male,15.7,Mandate,Pending
+INV000702,2024-11-05,100025,SIP,24040,Tamil Nadu,Coimbatore,B30,46-55,Female,94.1,UPI,Pending
+INV002156,2024-11-05,119092,Lumpsum,263010,Rajasthan,Jaipur,T30,26-35,Male,18.7,Cheque,Pending
+INV004645,2024-11-05,119095,Lumpsum,400145,Telangana,Hyderabad,T30,26-35,Female,10.9,Mandate,Pending
+INV004624,2024-11-05,125497,SIP,2564,Maharashtra,Pune,T30,26-35,Male,17.2,Net Banking,Pending
+INV004964,2024-11-05,148569,Redemption,472354,Rajasthan,Jaipur,T30,56+,Male,20.5,Cheque,Pending
+INV003637,2024-11-05,101207,SIP,26678,Telangana,Hyderabad,T30,36-45,Male,18.6,Mandate,Pending
+INV000860,2024-12-05,119094,Lumpsum,290425,Madhya Pradesh,Bhopal,B30,36-45,Female,51.8,UPI,Pending
+INV001695,2024-12-05,119120,Redemption,120909,Punjab,Amritsar,B30,36-45,Male,24.0,Cheque,Pending
+INV003558,2024-12-05,119095,SIP,2777,Uttar Pradesh,Lucknow,T30,18-25,Male,6.1,Net Banking,Pending
+INV002326,2024-12-05,120505,Lumpsum,479198,Telangana,Hyderabad,T30,36-45,Female,33.2,Mandate,Pending
+INV003320,2024-12-05,149324,SIP,52439,Tamil Nadu,Coimbatore,B30,56+,Male,73.7,UPI,Pending
+INV003480,2024-12-05,102885,Lumpsum,175017,Madhya Pradesh,Bhopal,B30,26-35,Male,24.4,Net Banking,Pending
+INV000102,2024-01-06,102887,SIP,57404,Gujarat,Surat,T30,26-35,Male,21.9,Net Banking,Pending
+INV004355,2024-02-06,120505,SIP,933,Haryana,Gurugram,T30,18-25,Male,5.6,Net Banking,Pending
+INV003660,2024-02-06,100033,Redemption,372713,Delhi,Noida,T30,26-35,Male,6.8,Cheque,Pending
+INV001580,2024-02-06,101208,Lumpsum,13783,Punjab,Chandigarh,T30,26-35,Male,18.7,Cheque,Pending
+INV000514,2024-02-06,119094,SIP,2430,West Bengal,Kolkata,T30,36-45,Male,43.2,UPI,Pending
+INV001695,2024-02-06,148569,Redemption,434660,Punjab,Amritsar,B30,36-45,Male,24.0,Mandate,Pending
+INV002896,2024-02-06,102885,Redemption,12276,Maharashtra,Nashik,B30,26-35,Male,21.5,Mandate,Pending
+INV002321,2024-02-06,119095,SIP,25499,Telangana,Hyderabad,T30,26-35,Male,22.5,Cheque,Pending
+INV003432,2024-03-06,102886,SIP,10785,Uttar Pradesh,Agra,B30,56+,Female,11.2,Cheque,Pending
+INV001514,2024-03-06,119092,SIP,5781,Delhi,Gurugram,T30,46-55,Male,75.8,Cheque,Pending
+INV002418,2024-03-06,119598,SIP,15190,Haryana,Faridabad,B30,36-45,Male,34.0,Net Banking,Pending
+INV000057,2024-03-06,119092,SIP,6162,Tamil Nadu,Chennai,T30,36-45,Male,59.9,Net Banking,Pending
+INV000131,2024-03-06,120503,SIP,8277,Telangana,Hyderabad,T30,36-45,Female,16.8,UPI,Pending
+INV000482,2024-04-06,118634,SIP,27133,Maharashtra,Mumbai,T30,26-35,Male,7.6,Net Banking,Pending
+INV004359,2024-04-06,120843,SIP,59608,Delhi,New Delhi,T30,26-35,Male,9.4,UPI,Pending
+INV003783,2024-04-06,101206,SIP,947,Madhya Pradesh,Indore,T30,18-25,Male,3.5,UPI,Pending
+INV004149,2024-04-06,149322,SIP,54629,Rajasthan,Udaipur,B30,56+,Female,78.2,Mandate,Pending
+INV004376,2024-04-06,119598,Redemption,329046,West Bengal,Kolkata,T30,46-55,Female,92.6,Mandate,Pending
+INV001415,2024-04-06,101207,Redemption,253184,Haryana,Gurugram,T30,56+,Male,33.1,UPI,Pending
+INV004335,2024-04-06,125497,SIP,2933,Gujarat,Ahmedabad,T30,26-35,Female,6.6,Cheque,Pending
+INV001781,2024-04-06,119598,Lumpsum,171772,Punjab,Amritsar,B30,36-45,Male,58.6,Cheque,Pending
+INV000802,2024-04-06,125497,Lumpsum,96385,Gujarat,Ahmedabad,T30,36-45,Male,34.4,UPI,Pending
+INV001458,2024-04-06,120844,SIP,8376,Tamil Nadu,Coimbatore,B30,46-55,Male,34.9,Net Banking,Pending
+INV002631,2024-05-06,125498,SIP,43788,Uttar Pradesh,Kanpur,B30,46-55,Female,93.8,Mandate,Pending
+INV003953,2024-05-06,102886,SIP,50570,Maharashtra,Pune,T30,36-45,Male,17.4,Net Banking,Pending
+INV004239,2024-05-06,120504,SIP,2281,Karnataka,Bangalore,T30,18-25,Female,6.3,UPI,Pending
+INV004953,2024-05-06,149322,SIP,826,Haryana,Faridabad,B30,36-45,Male,36.3,Mandate,Pending
+INV000351,2024-05-06,120506,Redemption,141482,Madhya Pradesh,Indore,T30,56+,Female,62.9,Net Banking,Pending
+INV003391,2024-06-06,102887,SIP,2513,West Bengal,Kolkata,T30,26-35,Male,20.2,Cheque,Pending
+INV001478,2024-06-06,118634,SIP,1983,Maharashtra,Mumbai,T30,36-45,Male,24.2,UPI,Pending
+INV002130,2024-06-06,100016,SIP,1171,Maharashtra,Pune,T30,46-55,Male,22.5,UPI,Pending
+INV002857,2024-06-06,120504,SIP,832,West Bengal,Kolkata,T30,56+,Male,36.7,Cheque,Pending
+INV001651,2024-06-06,101207,SIP,2202,Gujarat,Ahmedabad,T30,18-25,Male,4.1,Mandate,Pending
+INV000006,2024-06-06,100033,SIP,1059,Madhya Pradesh,Bhopal,B30,46-55,Female,43.0,Cheque,Pending
+INV000021,2024-06-06,120844,SIP,20323,Uttar Pradesh,Agra,B30,46-55,Male,76.8,Cheque,Pending
+INV002213,2024-07-06,101208,SIP,27363,Maharashtra,Pune,T30,36-45,Female,33.8,Cheque,Pending
+INV003129,2024-07-06,101207,Redemption,417229,Haryana,Gurugram,T30,36-45,Female,33.4,UPI,Pending
+INV000107,2024-08-06,102885,Lumpsum,287095,Maharashtra,Mumbai,T30,26-35,Male,14.7,UPI,Pending
+INV000477,2024-08-06,100025,Lumpsum,103873,Uttar Pradesh,Lucknow,T30,18-25,Female,5.3,UPI,Pending
+INV004702,2024-08-06,118632,SIP,56288,Maharashtra,Nashik,B30,26-35,Male,23.3,Cheque,Pending
+INV004655,2024-08-06,149324,Lumpsum,31835,Telangana,Hyderabad,T30,36-45,Male,19.7,Net Banking,Pending
+INV001592,2024-08-06,118634,Lumpsum,70844,Telangana,Hyderabad,T30,18-25,Male,4.3,Cheque,Pending
+INV001908,2024-09-06,118633,Lumpsum,218136,Uttar Pradesh,Kanpur,B30,26-35,Female,22.6,Net Banking,Pending
+INV002373,2024-09-06,148567,SIP,2042,Maharashtra,Pune,T30,36-45,Male,56.3,Net Banking,Pending
+INV002189,2024-09-06,119551,SIP,3548,Uttar Pradesh,Lucknow,T30,36-45,Male,37.4,Cheque,Pending
+INV001002,2024-09-06,119094,SIP,594,Telangana,Hyderabad,T30,36-45,Male,52.5,Mandate,Pending
+INV002302,2024-09-06,120504,Lumpsum,380597,West Bengal,Kolkata,T30,26-35,Male,10.1,UPI,Pending
+INV001170,2024-09-06,102885,Redemption,93163,Karnataka,Mysore,B30,36-45,Male,34.6,Cheque,Pending
+INV004080,2024-10-06,102886,SIP,13282,Punjab,Amritsar,B30,26-35,Female,18.7,UPI,Pending
+INV000646,2024-10-06,119093,SIP,1051,Uttar Pradesh,Lucknow,T30,26-35,Female,23.9,UPI,Pending
+INV000086,2024-10-06,120504,SIP,14025,Karnataka,Mysore,B30,18-25,Female,4.1,Cheque,Pending
+INV002010,2024-10-06,119093,Lumpsum,76076,Uttar Pradesh,Agra,B30,56+,Male,11.6,Mandate,Pending
+INV003344,2024-11-06,101208,Lumpsum,353812,Haryana,Gurugram,T30,36-45,Female,52.5,Mandate,Pending
+INV000262,2024-12-06,100025,SIP,15796,Telangana,Hyderabad,T30,36-45,Male,47.6,Net Banking,Pending
+INV004846,2024-12-06,125498,Redemption,137797,Rajasthan,Udaipur,B30,26-35,Male,9.2,Net Banking,Pending
+INV000810,2024-12-06,102887,Redemption,121259,Rajasthan,Jaipur,T30,26-35,Male,11.2,Net Banking,Pending
+INV000836,2024-12-06,100016,SIP,56629,Haryana,Gurugram,T30,26-35,Male,24.4,Net Banking,Pending
+INV004203,2024-12-06,119095,SIP,2440,Madhya Pradesh,Indore,T30,18-25,Male,7.9,Mandate,Pending
+INV001315,2024-12-06,119095,SIP,12413,Telangana,Hyderabad,T30,46-55,Female,32.9,Mandate,Pending
+INV002011,2024-12-06,119598,Redemption,283118,Tamil Nadu,Chennai,T30,36-45,Male,41.1,Cheque,Pending
+INV002712,2024-01-07,149324,SIP,7486,Karnataka,Bangalore,T30,46-55,Male,24.8,UPI,Pending
+INV000970,2024-01-07,120842,Lumpsum,285720,Tamil Nadu,Coimbatore,B30,46-55,Male,28.8,Net Banking,Pending
+INV004741,2024-01-07,120841,SIP,8079,Telangana,Hyderabad,T30,26-35,Female,24.9,Net Banking,Pending
+INV000584,2024-01-07,119095,SIP,2207,Uttar Pradesh,Kanpur,B30,46-55,Female,20.9,UPI,Pending
+INV004405,2024-01-07,148568,Redemption,496031,Madhya Pradesh,Indore,T30,36-45,Female,35.9,Net Banking,Pending
+INV000793,2024-01-07,148568,Lumpsum,211777,West Bengal,Kolkata,T30,26-35,Female,8.4,UPI,Pending
+INV001777,2024-01-07,119094,SIP,1759,West Bengal,Kolkata,T30,18-25,Female,7.6,Cheque,Pending
+INV003197,2024-02-07,118635,Lumpsum,6114,Punjab,Chandigarh,T30,26-35,Male,24.7,Mandate,Pending
+INV001826,2024-02-07,119598,SIP,17845,Punjab,Amritsar,B30,18-25,Male,4.7,UPI,Pending
+INV001805,2024-03-07,120503,SIP,497,Gujarat,Ahmedabad,T30,36-45,Male,44.9,Cheque,Pending
+INV002798,2024-03-07,119598,SIP,8365,Tamil Nadu,Coimbatore,B30,26-35,Female,24.5,Cheque,Pending
+INV001315,2024-03-07,118634,SIP,1687,Telangana,Hyderabad,T30,46-55,Female,32.9,UPI,Pending
+INV002533,2024-03-07,125498,SIP,809,Haryana,Faridabad,B30,46-55,Male,73.5,Net Banking,Pending
+INV002016,2024-04-07,119120,SIP,1683,Delhi,Noida,T30,46-55,Male,17.2,UPI,Pending
+INV001561,2024-04-07,101208,SIP,29182,Rajasthan,Udaipur,B30,36-45,Male,39.4,Mandate,Pending
+INV004061,2024-04-07,148567,SIP,45711,Punjab,Chandigarh,T30,26-35,Male,22.2,Net Banking,Pending
+INV003824,2024-04-07,101208,Lumpsum,469696,Telangana,Hyderabad,T30,26-35,Male,9.4,Net Banking,Pending
+INV001458,2024-05-07,120844,Lumpsum,140168,Tamil Nadu,Coimbatore,B30,46-55,Male,34.9,Mandate,Pending
+INV003543,2024-05-07,102885,Lumpsum,374623,Maharashtra,Nashik,B30,26-35,Male,8.3,Net Banking,Pending
+INV003031,2024-05-07,119094,Redemption,7261,Karnataka,Bangalore,T30,18-25,Male,7.7,Net Banking,Pending
+INV004731,2024-05-07,119094,Lumpsum,422684,Punjab,Amritsar,B30,26-35,Male,17.6,Net Banking,Pending
+INV002689,2024-05-07,118635,SIP,1135,Madhya Pradesh,Bhopal,B30,26-35,Male,7.4,UPI,Pending
+INV000309,2024-05-07,148568,SIP,956,Delhi,Gurugram,T30,26-35,Male,18.1,Cheque,Pending
+INV001037,2024-06-07,102886,SIP,8336,Haryana,Faridabad,B30,36-45,Female,41.8,Cheque,Pending
+INV002018,2024-06-07,101207,SIP,2495,Uttar Pradesh,Agra,B30,26-35,Female,18.0,Mandate,Pending
+INV003745,2024-06-07,120505,Lumpsum,290419,West Bengal,Kolkata,T30,36-45,Male,17.8,Cheque,Pending
+INV000350,2024-06-07,148568,SIP,16066,Uttar Pradesh,Lucknow,T30,46-55,Male,32.0,UPI,Pending
+INV000287,2024-06-07,148568,Redemption,342773,Uttar Pradesh,Kanpur,B30,56+,Female,15.9,Cheque,Pending
+INV003766,2024-06-07,118635,SIP,8985,West Bengal,Kolkata,T30,36-45,Male,52.3,UPI,Pending
+INV000285,2024-07-07,120505,Lumpsum,312793,Madhya Pradesh,Indore,T30,18-25,Female,3.6,UPI,Pending
+INV004992,2024-07-07,125497,Lumpsum,376369,Rajasthan,Udaipur,B30,26-35,Male,11.1,Mandate,Pending
+INV001666,2024-07-07,119551,SIP,51182,Madhya Pradesh,Bhopal,B30,36-45,Male,58.1,Net Banking,Pending
+INV004243,2024-07-07,100016,Redemption,524410,Punjab,Amritsar,B30,36-45,Female,38.7,UPI,Pending
+INV003279,2024-08-07,149324,SIP,3111,Rajasthan,Jaipur,T30,46-55,Female,19.4,Net Banking,Pending
+INV002947,2024-08-07,118636,Lumpsum,86418,Maharashtra,Nashik,B30,46-55,Male,73.3,UPI,Pending
+INV004910,2024-08-07,119552,SIP,11361,Karnataka,Mysore,B30,26-35,Female,22.7,UPI,Pending
+INV000601,2024-09-07,119092,Lumpsum,217669,Rajasthan,Jaipur,T30,46-55,Male,52.6,Net Banking,Pending
+INV002904,2024-09-07,119551,Redemption,540629,West Bengal,Kolkata,T30,36-45,Male,52.2,Mandate,Pending
+INV004108,2024-09-07,120506,SIP,2131,Madhya Pradesh,Indore,T30,36-45,Female,22.5,Cheque,Pending
+INV003110,2024-09-07,118635,Lumpsum,489053,Rajasthan,Jaipur,T30,26-35,Male,9.0,Net Banking,Pending
+INV004333,2024-10-07,119599,Lumpsum,265079,Telangana,Hyderabad,T30,36-45,Female,14.8,UPI,Pending
+INV001235,2024-10-07,148569,SIP,25662,Haryana,Faridabad,B30,26-35,Male,19.3,Cheque,Pending
+INV002862,2024-10-07,119094,SIP,572,Telangana,Hyderabad,T30,56+,Male,72.7,Cheque,Pending
+INV003892,2024-10-07,118632,Lumpsum,358731,Punjab,Amritsar,B30,46-55,Male,24.4,Net Banking,Pending
+INV000567,2024-11-07,149323,Lumpsum,377559,Delhi,New Delhi,T30,26-35,Male,9.1,Cheque,Pending
+INV001002,2024-11-07,118633,SIP,10436,Telangana,Hyderabad,T30,36-45,Male,52.5,Mandate,Pending
+INV000354,2024-11-07,100016,Lumpsum,191334,Telangana,Hyderabad,T30,26-35,Male,21.2,UPI,Pending
+INV001291,2024-11-07,119095,SIP,2755,Uttar Pradesh,Lucknow,T30,46-55,Male,89.1,Net Banking,Pending
+INV002782,2024-11-07,101206,SIP,12043,Punjab,Chandigarh,T30,18-25,Male,3.7,Mandate,Pending
+INV004125,2024-11-07,149324,SIP,40082,Gujarat,Surat,T30,26-35,Male,9.4,Mandate,Pending
+INV003542,2024-11-07,102886,SIP,5143,Telangana,Hyderabad,T30,26-35,Male,10.0,Mandate,Pending
+INV000058,2024-11-07,125498,SIP,9437,Maharashtra,Mumbai,T30,26-35,Male,19.9,Net Banking,Pending
+INV003925,2024-11-07,118636,Lumpsum,263187,Punjab,Amritsar,B30,26-35,Female,14.2,Mandate,Pending
+INV002577,2024-12-07,149323,SIP,46803,Karnataka,Mysore,B30,36-45,Female,60.0,UPI,Pending
+INV001223,2024-12-07,119120,Lumpsum,472584,Punjab,Amritsar,B30,56+,Male,46.0,UPI,Pending
+INV004939,2024-12-07,119552,SIP,44794,Punjab,Amritsar,B30,18-25,Male,4.7,Net Banking,Pending
+INV002942,2024-12-07,120503,SIP,573,Delhi,Noida,T30,36-45,Male,27.8,Mandate,Pending
+INV001178,2024-12-07,148567,SIP,1060,West Bengal,Kolkata,T30,26-35,Female,10.3,UPI,Pending
+INV004091,2024-12-07,149323,Lumpsum,75297,Tamil Nadu,Chennai,T30,26-35,Male,7.2,UPI,Pending
+INV001810,2024-12-07,120505,SIP,5742,Uttar Pradesh,Kanpur,B30,26-35,Female,10.1,UPI,Pending
+INV003957,2024-01-08,101206,Lumpsum,151528,Delhi,Noida,T30,36-45,Male,30.9,Mandate,Pending
+INV002614,2024-01-08,125498,SIP,873,Punjab,Chandigarh,T30,36-45,Male,13.2,UPI,Pending
+INV002951,2024-01-08,120844,SIP,4446,Karnataka,Bangalore,T30,36-45,Male,58.6,UPI,Pending
+INV001516,2024-01-08,148567,SIP,50723,Tamil Nadu,Coimbatore,B30,26-35,Male,22.0,Net Banking,Pending
+INV004680,2024-01-08,148569,Redemption,277131,Punjab,Chandigarh,T30,36-45,Male,26.8,UPI,Pending
+INV003819,2024-01-08,148567,Redemption,240243,Haryana,Gurugram,T30,26-35,Male,19.0,UPI,Pending
+INV000569,2024-02-08,118633,SIP,26522,Madhya Pradesh,Indore,T30,26-35,Male,8.0,Mandate,Pending
+INV001328,2024-02-08,120842,Redemption,468333,Uttar Pradesh,Lucknow,T30,26-35,Male,7.4,Net Banking,Pending
+INV000130,2024-02-08,119094,Redemption,243131,Madhya Pradesh,Indore,T30,56+,Female,69.4,UPI,Pending
+INV002196,2024-02-08,118635,SIP,42698,Delhi,Gurugram,T30,26-35,Female,23.6,Mandate,Pending
+INV004452,2024-02-08,149323,Lumpsum,93143,Rajasthan,Udaipur,B30,26-35,Male,17.6,Mandate,Pending
+INV002687,2024-03-08,119120,SIP,22156,Delhi,New Delhi,T30,36-45,Male,25.9,UPI,Pending
+INV002520,2024-03-08,119095,Lumpsum,390703,Tamil Nadu,Chennai,T30,36-45,Male,48.9,Net Banking,Pending
+INV000275,2024-03-08,100025,SIP,22551,Karnataka,Mysore,B30,26-35,Male,10.2,UPI,Pending
+INV002666,2024-03-08,100025,Lumpsum,223243,Madhya Pradesh,Bhopal,B30,46-55,Female,93.7,Cheque,Pending
+INV003375,2024-03-08,119095,SIP,56020,Telangana,Hyderabad,T30,56+,Female,62.2,Net Banking,Pending
+INV001223,2024-03-08,118636,SIP,10419,Punjab,Amritsar,B30,56+,Male,46.0,Mandate,Pending
+INV004635,2024-04-08,148568,SIP,48129,Punjab,Chandigarh,T30,18-25,Male,4.4,Mandate,Pending
+INV004619,2024-04-08,120842,SIP,3545,Gujarat,Ahmedabad,T30,46-55,Male,47.9,Cheque,Pending
+INV003495,2024-04-08,119094,SIP,551,West Bengal,Kolkata,T30,26-35,Female,22.9,UPI,Pending
+INV001836,2024-04-08,119599,Lumpsum,374891,Uttar Pradesh,Agra,B30,26-35,Male,17.4,UPI,Pending
+INV004451,2024-05-08,101207,SIP,8651,Madhya Pradesh,Bhopal,B30,56+,Male,78.6,Net Banking,Pending
+INV002364,2024-05-08,148569,Redemption,259729,Rajasthan,Jaipur,T30,46-55,Male,51.3,UPI,Pending
+INV002274,2024-06-08,118633,Lumpsum,321177,Tamil Nadu,Coimbatore,B30,18-25,Female,6.9,UPI,Pending
+INV002468,2024-06-08,148567,Lumpsum,438353,West Bengal,Kolkata,T30,46-55,Male,48.8,Cheque,Pending
+INV000580,2024-06-08,100033,Redemption,587757,Uttar Pradesh,Agra,B30,56+,Male,31.8,Cheque,Pending
+INV002035,2024-06-08,120506,Lumpsum,151938,Tamil Nadu,Chennai,T30,36-45,Male,12.2,UPI,Pending
+INV002161,2024-06-08,148568,SIP,8315,Maharashtra,Nashik,B30,26-35,Male,11.4,Cheque,Pending
+INV003593,2024-07-08,102886,SIP,1123,Karnataka,Bangalore,T30,26-35,Female,21.6,UPI,Pending
+INV003121,2024-07-08,149322,Lumpsum,21283,Telangana,Hyderabad,T30,36-45,Male,13.7,Cheque,Pending
+INV000707,2024-07-08,125498,SIP,2926,Karnataka,Mysore,B30,36-45,Female,46.6,UPI,Pending
+INV000864,2024-07-08,148569,SIP,4913,Tamil Nadu,Chennai,T30,26-35,Female,24.9,Cheque,Pending
+INV000857,2024-08-08,148569,SIP,5883,Gujarat,Ahmedabad,T30,26-35,Female,23.6,Mandate,Pending
+INV000845,2024-08-08,101208,SIP,876,Uttar Pradesh,Kanpur,B30,36-45,Male,17.5,Net Banking,Pending
+INV004915,2024-08-08,119552,SIP,23297,Uttar Pradesh,Kanpur,B30,26-35,Male,9.6,Cheque,Pending
+INV000045,2024-08-08,119120,SIP,805,Uttar Pradesh,Lucknow,T30,36-45,Male,26.2,UPI,Pending
+INV003025,2024-09-08,120505,Lumpsum,133343,Gujarat,Surat,T30,26-35,Female,11.9,Mandate,Pending
+INV000563,2024-09-08,118634,Lumpsum,35945,Uttar Pradesh,Lucknow,T30,26-35,Male,15.5,Cheque,Pending
+INV000802,2024-09-08,102886,Lumpsum,253679,Gujarat,Ahmedabad,T30,36-45,Male,34.4,UPI,Pending
+INV002645,2024-09-08,100025,SIP,9387,Haryana,Gurugram,T30,46-55,Female,67.7,UPI,Pending
+INV001058,2024-09-08,119093,Lumpsum,56181,Uttar Pradesh,Kanpur,B30,36-45,Male,28.2,Net Banking,Pending
+INV000487,2024-09-08,125498,Lumpsum,325485,Telangana,Hyderabad,T30,36-45,Male,41.7,Cheque,Pending
+INV003525,2024-10-08,102887,Lumpsum,36125,Karnataka,Mysore,B30,36-45,Male,36.1,Cheque,Pending
+INV000733,2024-10-08,118635,Lumpsum,274272,Uttar Pradesh,Lucknow,T30,18-25,Male,3.9,Net Banking,Pending
+INV001006,2024-10-08,148568,SIP,29912,Tamil Nadu,Coimbatore,B30,56+,Female,75.6,UPI,Pending
+INV001676,2024-10-08,118636,Lumpsum,483880,Haryana,Faridabad,B30,56+,Female,30.9,Cheque,Pending
+INV001798,2024-10-08,101206,SIP,3516,Tamil Nadu,Chennai,T30,36-45,Female,21.3,Mandate,Pending
+INV001202,2024-10-08,101207,SIP,16694,Karnataka,Bangalore,T30,26-35,Male,11.3,UPI,Pending
+INV000341,2024-11-08,149323,SIP,2065,Delhi,New Delhi,T30,26-35,Male,19.6,UPI,Pending
+INV002877,2024-11-08,119552,Redemption,47528,Rajasthan,Jaipur,T30,36-45,Male,56.5,UPI,Pending
+INV001017,2024-11-08,119551,SIP,2922,West Bengal,Kolkata,T30,26-35,Female,19.0,UPI,Pending
+INV003172,2024-12-08,120506,SIP,551,Delhi,Gurugram,T30,26-35,Male,21.5,UPI,Pending
+INV002302,2024-12-08,101208,SIP,564,West Bengal,Kolkata,T30,26-35,Male,10.1,Net Banking,Pending
+INV001219,2024-12-08,148568,SIP,7109,West Bengal,Kolkata,T30,26-35,Male,18.4,Mandate,Pending
+INV004540,2024-12-08,148569,SIP,56071,Punjab,Chandigarh,T30,36-45,Male,48.9,UPI,Pending
+INV002265,2024-01-09,119599,SIP,849,Rajasthan,Jaipur,T30,18-25,Female,3.8,Cheque,Pending
+INV000802,2024-01-09,118632,SIP,26484,Gujarat,Ahmedabad,T30,36-45,Male,34.4,Mandate,Pending
+INV003036,2024-01-09,119093,SIP,5534,Telangana,Hyderabad,T30,26-35,Male,18.2,Net Banking,Pending
+INV004555,2024-01-09,120505,SIP,17814,Uttar Pradesh,Lucknow,T30,36-45,Female,24.4,UPI,Pending
+INV000490,2024-01-09,119095,SIP,24512,Delhi,New Delhi,T30,26-35,Male,10.0,Cheque,Pending
+INV004620,2024-01-09,102886,SIP,897,Maharashtra,Pune,T30,36-45,Male,58.6,Net Banking,Pending
+INV002159,2024-02-09,118635,SIP,21392,Haryana,Gurugram,T30,26-35,Male,7.0,UPI,Pending
+INV002105,2024-02-09,118633,Redemption,288896,Haryana,Gurugram,T30,18-25,Female,3.7,UPI,Pending
+INV004434,2024-02-09,100016,SIP,6983,Gujarat,Surat,T30,46-55,Male,17.7,Cheque,Pending
+INV001993,2024-02-09,101206,Lumpsum,187705,Uttar Pradesh,Agra,B30,36-45,Female,44.2,Mandate,Pending
+INV002530,2024-03-09,102887,SIP,5775,Telangana,Hyderabad,T30,36-45,Male,53.9,UPI,Pending
+INV001798,2024-03-09,148567,SIP,10753,Tamil Nadu,Chennai,T30,36-45,Female,21.3,Mandate,Pending
+INV002211,2024-03-09,100016,Lumpsum,245517,Gujarat,Surat,T30,26-35,Male,11.3,UPI,Pending
+INV003995,2024-03-09,101207,Redemption,448180,Uttar Pradesh,Agra,B30,36-45,Female,33.8,UPI,Pending
+INV004608,2024-03-09,101208,SIP,9046,Karnataka,Bangalore,T30,26-35,Female,23.3,Net Banking,Pending
+INV001028,2024-03-09,100016,SIP,10121,Rajasthan,Jaipur,T30,46-55,Female,67.4,Mandate,Pending
+INV004932,2024-03-09,100033,SIP,16353,Tamil Nadu,Chennai,T30,26-35,Female,21.1,Mandate,Pending
+INV001206,2024-03-09,125498,Lumpsum,27115,Delhi,Noida,T30,26-35,Male,11.7,Mandate,Pending
+INV004138,2024-03-09,100016,Lumpsum,526229,Madhya Pradesh,Indore,T30,36-45,Male,18.2,Cheque,Pending
+INV003835,2024-03-09,120504,SIP,2381,Delhi,Noida,T30,36-45,Female,58.3,Cheque,Pending
+INV003584,2024-03-09,118636,SIP,6860,Punjab,Amritsar,B30,26-35,Male,12.6,Mandate,Pending
+INV001214,2024-03-09,120507,Redemption,199144,Telangana,Hyderabad,T30,36-45,Male,19.8,Cheque,Pending
+INV002864,2024-03-09,120843,SIP,2125,Madhya Pradesh,Bhopal,B30,26-35,Male,6.8,Mandate,Pending
+INV004822,2024-04-09,120844,SIP,3461,Rajasthan,Udaipur,B30,26-35,Male,14.8,Mandate,Pending
+INV002424,2024-04-09,148567,SIP,26070,Telangana,Hyderabad,T30,56+,Female,51.2,Net Banking,Pending
+INV002639,2024-04-09,120507,SIP,26743,Gujarat,Ahmedabad,T30,36-45,Male,20.7,UPI,Pending
+INV003045,2024-04-09,119552,SIP,11942,Telangana,Hyderabad,T30,26-35,Male,12.2,Cheque,Pending
+INV001986,2024-04-09,119094,Redemption,128856,Madhya Pradesh,Indore,T30,36-45,Female,17.4,Net Banking,Pending
+INV001343,2024-04-09,120506,Lumpsum,175204,Gujarat,Surat,T30,18-25,Female,6.9,Net Banking,Pending
+INV001244,2024-06-09,100016,SIP,10987,Uttar Pradesh,Agra,B30,26-35,Male,20.0,Mandate,Pending
+INV002758,2024-07-09,120506,Redemption,18249,Delhi,Gurugram,T30,26-35,Male,7.3,Mandate,Pending
+INV004391,2024-07-09,119092,SIP,12260,Maharashtra,Mumbai,T30,26-35,Female,23.3,Mandate,Pending
+INV004911,2024-07-09,119551,SIP,5622,West Bengal,Kolkata,T30,26-35,Female,9.4,Net Banking,Pending
+INV004855,2024-07-09,119551,SIP,2320,Madhya Pradesh,Bhopal,B30,36-45,Female,49.4,Net Banking,Pending
+INV000844,2024-08-09,119599,SIP,1148,Gujarat,Surat,T30,26-35,Male,6.5,UPI,Pending
+INV004223,2024-08-09,100016,Lumpsum,428421,Uttar Pradesh,Agra,B30,36-45,Female,49.3,Net Banking,Pending
+INV000697,2024-08-09,100016,Lumpsum,407537,Gujarat,Ahmedabad,T30,36-45,Male,41.4,Net Banking,Pending
+INV004348,2024-08-09,119094,Lumpsum,186190,Delhi,New Delhi,T30,26-35,Female,13.4,UPI,Pending
+INV000925,2024-09-09,102885,Lumpsum,452936,Karnataka,Mysore,B30,18-25,Male,3.6,Net Banking,Pending
+INV002630,2024-09-09,120843,SIP,16150,Punjab,Amritsar,B30,36-45,Male,19.6,UPI,Pending
+INV004503,2024-10-09,148569,SIP,11576,Gujarat,Ahmedabad,T30,36-45,Male,14.9,Net Banking,Pending
+INV001815,2024-10-09,102887,SIP,5891,West Bengal,Kolkata,T30,26-35,Female,23.7,Net Banking,Pending
+INV004266,2024-10-09,119093,Lumpsum,562361,Delhi,New Delhi,T30,36-45,Male,35.9,Cheque,Pending
+INV002747,2024-10-09,120844,Lumpsum,378344,Haryana,Faridabad,B30,46-55,Male,34.0,UPI,Pending
+INV003568,2024-11-09,101208,Lumpsum,44974,Tamil Nadu,Chennai,T30,18-25,Female,5.3,Mandate,Pending
+INV003579,2024-11-09,148569,SIP,5677,West Bengal,Kolkata,T30,18-25,Male,4.6,Net Banking,Pending
+INV004188,2024-11-09,149323,Lumpsum,259381,Tamil Nadu,Chennai,T30,26-35,Male,7.4,Net Banking,Pending
+INV002409,2024-11-09,119095,Lumpsum,310198,Punjab,Amritsar,B30,18-25,Female,4.9,Mandate,Pending
+INV001596,2024-12-09,120843,Redemption,96048,Telangana,Hyderabad,T30,46-55,Male,61.3,Cheque,Pending
+INV002138,2024-12-09,119094,SIP,3323,Karnataka,Bangalore,T30,46-55,Female,78.2,UPI,Pending
+INV002274,2024-12-09,125498,Lumpsum,303703,Tamil Nadu,Coimbatore,B30,18-25,Female,6.9,Cheque,Pending
+INV003177,2024-12-09,102885,Redemption,38151,Uttar Pradesh,Kanpur,B30,18-25,Male,4.2,UPI,Pending
+INV002523,2024-12-09,149322,Lumpsum,336950,Telangana,Hyderabad,T30,46-55,Female,57.2,Cheque,Pending
+INV002090,2024-12-09,149322,SIP,1172,Maharashtra,Mumbai,T30,26-35,Male,23.7,Net Banking,Pending
+INV002954,2024-01-10,120842,Lumpsum,250823,Delhi,New Delhi,T30,26-35,Female,6.0,Mandate,Pending
+INV000853,2024-01-10,102885,SIP,8628,Punjab,Chandigarh,T30,26-35,Female,8.0,Net Banking,Pending
+INV002467,2024-01-10,100025,SIP,21251,Punjab,Chandigarh,T30,36-45,Male,12.3,UPI,Pending
+INV004823,2024-01-10,119092,Lumpsum,371623,Rajasthan,Jaipur,T30,36-45,Female,52.6,UPI,Pending
+INV003581,2024-02-10,101208,SIP,1870,Tamil Nadu,Coimbatore,B30,56+,Male,15.3,Net Banking,Pending
+INV001498,2024-02-10,120844,Lumpsum,240827,Gujarat,Ahmedabad,T30,36-45,Male,34.7,Net Banking,Pending
+INV002981,2024-02-10,120843,Redemption,101381,Maharashtra,Mumbai,T30,18-25,Female,7.3,Cheque,Pending
+INV000098,2024-02-10,148569,SIP,2712,Telangana,Hyderabad,T30,36-45,Male,33.8,Cheque,Pending
+INV002065,2024-02-10,148567,SIP,4495,Rajasthan,Udaipur,B30,46-55,Male,78.6,Mandate,Pending
+INV002348,2024-03-10,120503,SIP,852,Uttar Pradesh,Agra,B30,26-35,Male,13.4,Cheque,Pending
+INV001280,2024-03-10,120505,Redemption,237602,Rajasthan,Jaipur,T30,18-25,Male,4.7,UPI,Pending
+INV000531,2024-03-10,101207,SIP,15229,Delhi,Gurugram,T30,56+,Male,64.9,UPI,Pending
+INV002668,2024-03-10,100033,SIP,4374,Delhi,Gurugram,T30,26-35,Male,9.8,Net Banking,Pending
+INV003075,2024-04-10,102887,SIP,3347,Delhi,Gurugram,T30,46-55,Male,83.5,Net Banking,Pending
+INV002831,2024-04-10,118633,SIP,2514,Telangana,Hyderabad,T30,56+,Female,78.0,Net Banking,Pending
+INV001763,2024-04-10,101207,SIP,9193,Uttar Pradesh,Lucknow,T30,46-55,Male,42.0,Net Banking,Pending
+INV002811,2024-04-10,101206,Lumpsum,117441,Uttar Pradesh,Agra,B30,36-45,Male,43.7,Net Banking,Pending
+INV003467,2024-04-10,120506,Redemption,281527,Madhya Pradesh,Indore,T30,46-55,Female,89.7,Net Banking,Pending
+INV004984,2024-05-10,120841,Lumpsum,158979,Uttar Pradesh,Agra,B30,46-55,Female,78.8,UPI,Pending
+INV003686,2024-05-10,118634,Lumpsum,60916,Gujarat,Surat,T30,18-25,Male,3.8,UPI,Pending
+INV000850,2024-05-10,120505,SIP,447,Maharashtra,Pune,T30,36-45,Male,23.7,Net Banking,Pending
+INV003513,2024-05-10,120504,Lumpsum,320161,West Bengal,Kolkata,T30,36-45,Male,57.3,UPI,Pending
+INV000847,2024-05-10,120841,SIP,2417,West Bengal,Kolkata,T30,26-35,Female,17.8,UPI,Pending
+INV003220,2024-05-10,101206,SIP,17130,Madhya Pradesh,Bhopal,B30,26-35,Male,7.6,Cheque,Pending
+INV004595,2024-06-10,118635,Lumpsum,203490,Rajasthan,Udaipur,B30,36-45,Male,24.0,Net Banking,Pending
+INV000614,2024-06-10,119093,Lumpsum,173320,Rajasthan,Udaipur,B30,26-35,Male,6.1,Mandate,Pending
+INV002112,2024-06-10,101206,SIP,7367,Madhya Pradesh,Indore,T30,56+,Male,41.3,Cheque,Pending
+INV003335,2024-06-10,149323,Redemption,87690,Maharashtra,Pune,T30,18-25,Male,4.1,Net Banking,Pending
+INV000693,2024-06-10,120841,Lumpsum,431855,Haryana,Faridabad,B30,26-35,Male,11.0,Cheque,Pending
+INV004764,2024-06-10,118636,SIP,4912,Punjab,Amritsar,B30,46-55,Female,79.4,UPI,Pending
+INV001530,2024-06-10,119598,SIP,2011,Telangana,Hyderabad,T30,26-35,Male,21.0,UPI,Pending
+INV003872,2024-06-10,119552,Lumpsum,460938,Uttar Pradesh,Kanpur,B30,26-35,Male,20.1,Net Banking,Pending
+INV004683,2024-07-10,125497,SIP,11702,Madhya Pradesh,Indore,T30,26-35,Male,14.4,Mandate,Pending
+INV004201,2024-07-10,119551,Lumpsum,330253,Telangana,Hyderabad,T30,36-45,Male,20.2,Mandate,Pending
+INV003104,2024-07-10,120504,Lumpsum,253172,Uttar Pradesh,Lucknow,T30,26-35,Male,7.8,UPI,Pending
+INV000191,2024-07-10,100016,SIP,7916,Karnataka,Bangalore,T30,26-35,Male,23.1,Cheque,Pending
+INV000781,2024-07-10,100025,SIP,27804,Delhi,Gurugram,T30,26-35,Male,6.8,Cheque,Pending
+INV003720,2024-07-10,120844,SIP,9402,Madhya Pradesh,Bhopal,B30,36-45,Female,49.4,Cheque,Pending
+INV001328,2024-07-10,119094,SIP,1985,Uttar Pradesh,Lucknow,T30,26-35,Male,7.4,Cheque,Pending
+INV004742,2024-07-10,119552,Redemption,179146,Punjab,Chandigarh,T30,26-35,Male,16.2,Cheque,Pending
+INV001377,2024-07-10,119552,Redemption,199643,Maharashtra,Mumbai,T30,56+,Female,64.7,UPI,Pending
+INV002347,2024-08-10,101208,SIP,10578,Delhi,New Delhi,T30,26-35,Female,6.5,Net Banking,Pending
+INV003416,2024-08-10,120505,Lumpsum,39429,West Bengal,Kolkata,T30,26-35,Male,22.3,UPI,Pending
+INV000566,2024-08-10,120505,Lumpsum,311055,Uttar Pradesh,Agra,B30,36-45,Male,18.2,Net Banking,Pending
+INV001128,2024-09-10,100025,SIP,15981,West Bengal,Kolkata,T30,36-45,Female,43.2,UPI,Pending
+INV002535,2024-09-10,119095,SIP,5056,Rajasthan,Udaipur,B30,36-45,Male,22.6,Net Banking,Pending
+INV000997,2024-09-10,149324,SIP,2130,Rajasthan,Udaipur,B30,26-35,Male,17.8,Mandate,Pending
+INV001223,2024-09-10,102886,SIP,11240,Punjab,Amritsar,B30,56+,Male,46.0,Net Banking,Pending
+INV004284,2024-10-10,118634,SIP,7421,Rajasthan,Udaipur,B30,36-45,Male,40.7,Cheque,Pending
+INV003463,2024-10-10,125497,SIP,2036,Uttar Pradesh,Kanpur,B30,26-35,Male,14.1,Cheque,Pending
+INV003710,2024-10-10,118636,SIP,29357,Rajasthan,Udaipur,B30,26-35,Male,19.6,Net Banking,Pending
+INV001049,2024-10-10,120505,Redemption,430387,Madhya Pradesh,Indore,T30,36-45,Female,52.5,UPI,Pending
+INV002382,2024-10-10,118632,SIP,2234,Maharashtra,Mumbai,T30,26-35,Male,18.5,Cheque,Pending
+INV002122,2024-10-10,149324,SIP,2275,Gujarat,Ahmedabad,T30,46-55,Male,46.3,Cheque,Pending
+INV003634,2024-11-10,100016,SIP,948,Punjab,Chandigarh,T30,46-55,Female,87.5,Cheque,Pending
+INV002417,2024-11-10,119599,SIP,58191,Tamil Nadu,Coimbatore,B30,26-35,Male,16.8,Cheque,Pending
+INV001701,2024-11-10,100033,Lumpsum,402649,Karnataka,Mysore,B30,26-35,Female,24.4,UPI,Pending
+INV003182,2024-11-10,119598,SIP,55841,Tamil Nadu,Chennai,T30,18-25,Female,4.8,Mandate,Pending
+INV003475,2024-11-10,120843,SIP,2933,Telangana,Hyderabad,T30,26-35,Male,20.7,UPI,Pending
+INV001257,2024-11-10,120841,Redemption,345826,Punjab,Chandigarh,T30,26-35,Female,6.3,Mandate,Pending
+INV000005,2024-11-10,120504,SIP,48844,Punjab,Amritsar,B30,26-35,Female,10.4,Net Banking,Pending
+INV002112,2024-11-10,100025,SIP,29226,Madhya Pradesh,Indore,T30,56+,Male,41.3,UPI,Pending
+INV003809,2024-12-10,100016,Lumpsum,543293,Tamil Nadu,Coimbatore,B30,36-45,Male,45.3,Mandate,Pending
+INV000332,2024-12-10,119599,SIP,2827,Telangana,Hyderabad,T30,36-45,Female,12.9,Cheque,Pending
+INV000772,2024-12-10,118632,Redemption,286484,Karnataka,Bangalore,T30,56+,Female,16.1,Cheque,Pending
+INV001312,2024-12-10,120842,SIP,2739,Delhi,Noida,T30,26-35,Male,6.9,Net Banking,Pending
+INV004412,2024-12-10,120503,SIP,1033,Punjab,Amritsar,B30,26-35,Female,21.6,UPI,Pending
+INV001075,2024-12-10,149323,SIP,2045,Punjab,Chandigarh,T30,26-35,Female,24.5,UPI,Pending
+INV002766,2024-01-11,120843,SIP,13913,Punjab,Chandigarh,T30,26-35,Female,8.7,Cheque,Pending
+INV002113,2024-01-11,119095,Redemption,324048,Maharashtra,Nashik,B30,26-35,Male,21.6,UPI,Pending
+INV003649,2024-01-11,149324,Lumpsum,91003,Haryana,Gurugram,T30,46-55,Female,79.9,Mandate,Pending
+INV001827,2024-01-11,149322,SIP,12812,Haryana,Faridabad,B30,36-45,Female,54.3,Mandate,Pending
+INV001979,2024-01-11,120503,Lumpsum,112761,Maharashtra,Pune,T30,26-35,Male,12.2,Cheque,Pending
+INV004037,2024-01-11,120844,Lumpsum,447237,Gujarat,Ahmedabad,T30,26-35,Male,20.8,Cheque,Pending
+INV004741,2024-01-11,118633,SIP,8259,Telangana,Hyderabad,T30,26-35,Female,24.9,UPI,Pending
+INV000092,2024-01-11,120843,SIP,533,Haryana,Gurugram,T30,18-25,Female,3.7,Mandate,Pending
+INV001202,2024-01-11,102885,SIP,7085,Karnataka,Bangalore,T30,26-35,Male,11.3,UPI,Pending
+INV004939,2024-01-11,149324,Lumpsum,180774,Punjab,Amritsar,B30,18-25,Male,4.7,Net Banking,Pending
+INV003598,2024-01-11,119093,Lumpsum,133565,Delhi,Gurugram,T30,26-35,Female,12.7,Cheque,Pending
+INV000381,2024-02-11,101207,SIP,5501,Telangana,Hyderabad,T30,36-45,Female,41.2,Mandate,Pending
+INV000741,2024-03-11,120505,SIP,26489,Rajasthan,Udaipur,B30,26-35,Male,17.4,Cheque,Pending
+INV002128,2024-03-11,149323,Lumpsum,282418,Rajasthan,Udaipur,B30,26-35,Female,21.6,Mandate,Pending
+INV000390,2024-03-11,101208,SIP,49312,Karnataka,Bangalore,T30,26-35,Male,24.9,UPI,Pending
+INV000232,2024-03-11,118636,Lumpsum,274112,Uttar Pradesh,Agra,B30,26-35,Male,15.7,Net Banking,Pending
+INV002446,2024-03-11,119095,Lumpsum,330980,Tamil Nadu,Coimbatore,B30,26-35,Male,12.9,Cheque,Pending
+INV000276,2024-03-11,119552,SIP,2793,Telangana,Hyderabad,T30,36-45,Female,38.3,Cheque,Pending
+INV002807,2024-03-11,120503,SIP,2790,Madhya Pradesh,Indore,T30,46-55,Male,26.7,Cheque,Pending
+INV002747,2024-04-11,119094,SIP,9408,Haryana,Faridabad,B30,46-55,Male,34.0,Mandate,Pending
+INV002452,2024-04-11,102887,SIP,915,Uttar Pradesh,Kanpur,B30,18-25,Male,5.1,Net Banking,Pending
+INV002674,2024-04-11,148569,Lumpsum,61845,Karnataka,Mysore,B30,26-35,Female,7.4,Net Banking,Pending
+INV003972,2024-04-11,119092,Redemption,441367,Uttar Pradesh,Agra,B30,26-35,Male,10.2,UPI,Pending
+INV003370,2024-04-11,149324,Redemption,306079,Karnataka,Mysore,B30,56+,Female,54.8,Net Banking,Pending
+INV003755,2024-05-11,125498,SIP,5110,Punjab,Chandigarh,T30,46-55,Male,42.7,UPI,Pending
+INV000396,2024-06-11,119598,SIP,1122,Rajasthan,Jaipur,T30,46-55,Male,38.5,Cheque,Pending
+INV001951,2024-06-11,120842,SIP,8644,Punjab,Chandigarh,T30,26-35,Male,10.6,Net Banking,Pending
+INV004802,2024-06-11,149323,Redemption,233075,Uttar Pradesh,Kanpur,B30,26-35,Male,20.9,Net Banking,Pending
+INV002862,2024-06-11,120503,Redemption,75323,Telangana,Hyderabad,T30,56+,Male,72.7,Mandate,Pending
+INV002142,2024-06-11,101208,SIP,16559,Tamil Nadu,Chennai,T30,18-25,Male,3.6,UPI,Pending
+INV003028,2024-07-11,120843,SIP,14050,Tamil Nadu,Chennai,T30,26-35,Female,12.8,Net Banking,Pending
+INV003082,2024-07-11,120841,SIP,5587,Telangana,Hyderabad,T30,26-35,Male,18.7,Cheque,Pending
+INV002535,2024-07-11,101208,SIP,5840,Rajasthan,Udaipur,B30,36-45,Male,22.6,Cheque,Pending
+INV003090,2024-07-11,118634,SIP,508,Karnataka,Bangalore,T30,26-35,Male,16.9,Mandate,Pending
+INV000446,2024-07-11,102886,Lumpsum,438990,Rajasthan,Jaipur,T30,26-35,Female,23.8,Cheque,Pending
+INV003558,2024-07-11,120842,Lumpsum,362738,Uttar Pradesh,Lucknow,T30,18-25,Male,6.1,UPI,Pending
+INV000449,2024-07-11,100016,SIP,5843,Haryana,Faridabad,B30,18-25,Male,6.8,Net Banking,Pending
+INV002015,2024-08-11,101208,Lumpsum,21711,Delhi,New Delhi,T30,26-35,Female,11.1,Net Banking,Pending
+INV000087,2024-08-11,120505,SIP,26554,Rajasthan,Jaipur,T30,36-45,Male,56.2,Net Banking,Pending
+INV003996,2024-08-11,120842,SIP,1076,Karnataka,Bangalore,T30,36-45,Female,39.8,Cheque,Pending
+INV000567,2024-09-11,118634,Lumpsum,423868,Delhi,New Delhi,T30,26-35,Male,9.1,Cheque,Pending
+INV002323,2024-09-11,148569,SIP,6147,West Bengal,Kolkata,T30,36-45,Female,33.7,UPI,Pending
+INV004413,2024-09-11,125497,SIP,55572,Maharashtra,Mumbai,T30,26-35,Male,14.7,Net Banking,Pending
+INV004542,2024-09-11,100033,Lumpsum,367725,Maharashtra,Pune,T30,36-45,Male,53.7,Mandate,Pending
+INV002035,2024-09-11,101208,Redemption,350315,Tamil Nadu,Chennai,T30,36-45,Male,12.2,Cheque,Pending
+INV004526,2024-10-11,118634,Lumpsum,415448,West Bengal,Kolkata,T30,36-45,Male,19.9,UPI,Pending
+INV002429,2024-10-11,120505,Lumpsum,407517,Rajasthan,Udaipur,B30,26-35,Male,11.2,UPI,Pending
+INV004842,2024-10-11,102886,Redemption,38459,Rajasthan,Udaipur,B30,46-55,Male,32.8,UPI,Pending
+INV000552,2024-10-11,149322,SIP,2312,Uttar Pradesh,Lucknow,T30,36-45,Female,35.8,Net Banking,Pending
+INV003399,2024-11-11,100033,SIP,5452,Telangana,Hyderabad,T30,26-35,Female,16.0,Mandate,Pending
+INV001625,2024-11-11,119095,SIP,3417,Uttar Pradesh,Kanpur,B30,46-55,Female,78.2,UPI,Pending
+INV003847,2024-11-11,102887,Lumpsum,370596,Telangana,Hyderabad,T30,26-35,Male,19.7,Net Banking,Pending
+INV004011,2024-11-11,120842,Redemption,276234,Punjab,Amritsar,B30,18-25,Female,5.0,Net Banking,Pending
+INV001644,2024-11-11,120506,Lumpsum,376265,Madhya Pradesh,Bhopal,B30,18-25,Female,6.7,Cheque,Pending
+INV003450,2024-11-11,120842,SIP,934,Maharashtra,Nashik,B30,18-25,Female,4.2,Cheque,Pending
+INV001213,2024-11-11,101208,Redemption,465087,Punjab,Amritsar,B30,36-45,Male,57.7,Cheque,Pending
+INV004984,2024-12-11,102887,SIP,400,Uttar Pradesh,Agra,B30,46-55,Female,78.8,UPI,Pending
+INV002332,2024-12-11,102886,Redemption,26593,Punjab,Chandigarh,T30,26-35,Female,13.4,Cheque,Pending
+INV001223,2024-12-11,119094,SIP,571,Punjab,Amritsar,B30,56+,Male,46.0,Mandate,Pending
+INV003619,2024-12-11,100016,Redemption,438774,West Bengal,Kolkata,T30,18-25,Female,3.3,UPI,Pending
+INV000388,2024-12-11,119120,SIP,10858,Maharashtra,Nashik,B30,36-45,Male,33.6,UPI,Pending
+INV003568,2024-12-11,148569,Redemption,43917,Tamil Nadu,Chennai,T30,18-25,Female,5.3,Mandate,Pending
+INV000175,2024-12-11,101208,SIP,4186,Karnataka,Bangalore,T30,26-35,Male,17.3,UPI,Pending
+INV002322,2024-12-11,120504,Lumpsum,309296,Tamil Nadu,Chennai,T30,18-25,Male,3.3,Net Banking,Pending
+INV000793,2024-12-11,149324,SIP,6404,West Bengal,Kolkata,T30,26-35,Female,8.4,UPI,Pending
+INV002701,2024-12-11,102885,SIP,436,Rajasthan,Jaipur,T30,26-35,Male,11.6,Cheque,Pending
+INV004818,2024-12-11,120505,Lumpsum,207568,Maharashtra,Pune,T30,26-35,Male,23.5,Mandate,Pending
+INV004819,2024-12-11,118633,SIP,452,Telangana,Hyderabad,T30,26-35,Female,14.8,Mandate,Pending
+INV000245,2024-01-12,100033,SIP,8266,Punjab,Amritsar,B30,26-35,Male,6.2,Net Banking,Pending
+INV002256,2024-01-12,101207,SIP,15790,Rajasthan,Jaipur,T30,46-55,Male,49.6,Net Banking,Pending
+INV004212,2024-01-12,118634,SIP,28720,Uttar Pradesh,Kanpur,B30,36-45,Male,41.5,Cheque,Pending
+INV000966,2024-01-12,102885,SIP,6893,Telangana,Hyderabad,T30,26-35,Male,22.8,Mandate,Pending
+INV003257,2024-02-12,119094,SIP,55712,Rajasthan,Jaipur,T30,56+,Male,34.8,Net Banking,Pending
+INV001508,2024-02-12,118634,Redemption,381082,Tamil Nadu,Coimbatore,B30,46-55,Male,63.3,UPI,Pending
+INV000834,2024-02-12,118632,SIP,44427,Uttar Pradesh,Agra,B30,18-25,Female,6.6,Net Banking,Pending
+INV004004,2024-02-12,118634,SIP,57390,Delhi,Gurugram,T30,18-25,Male,3.1,Cheque,Pending
+INV000398,2024-02-12,118635,Lumpsum,334001,Madhya Pradesh,Indore,T30,46-55,Male,28.2,Mandate,Pending
+INV004232,2024-02-12,120506,SIP,3421,Tamil Nadu,Chennai,T30,26-35,Male,19.0,Net Banking,Pending
+INV004413,2024-02-12,120505,Lumpsum,146396,Maharashtra,Mumbai,T30,26-35,Male,14.7,Mandate,Pending
+INV000568,2024-02-12,149323,SIP,1053,Delhi,New Delhi,T30,36-45,Male,48.4,Cheque,Pending
+INV001354,2024-03-12,148568,Lumpsum,208864,Tamil Nadu,Coimbatore,B30,18-25,Male,7.0,Mandate,Pending
+INV000765,2024-03-12,120842,Redemption,81247,Telangana,Hyderabad,T30,18-25,Male,4.6,Net Banking,Pending
+INV000536,2024-03-12,118633,Redemption,353765,Delhi,New Delhi,T30,36-45,Female,29.6,UPI,Pending
+INV001173,2024-03-12,118632,SIP,3411,Punjab,Chandigarh,T30,26-35,Female,7.8,Net Banking,Pending
+INV003326,2024-03-12,119094,SIP,25787,Karnataka,Bangalore,T30,36-45,Male,40.9,Mandate,Pending
+INV000704,2024-03-12,119095,Redemption,386756,Gujarat,Ahmedabad,T30,18-25,Male,4.5,Cheque,Pending
+INV003943,2024-04-12,120842,SIP,3116,Telangana,Hyderabad,T30,46-55,Male,46.2,Cheque,Pending
+INV001175,2024-04-12,120842,SIP,11893,Punjab,Chandigarh,T30,36-45,Male,33.5,Net Banking,Pending
+INV000147,2024-04-12,119598,Redemption,101914,Rajasthan,Jaipur,T30,26-35,Male,15.7,Cheque,Pending
+INV001018,2024-04-12,119094,Lumpsum,167739,Telangana,Hyderabad,T30,46-55,Female,65.2,UPI,Pending
+INV001877,2024-05-12,100033,Redemption,378300,Tamil Nadu,Coimbatore,B30,56+,Male,62.1,UPI,Pending
+INV002980,2024-05-12,119552,SIP,1177,Maharashtra,Pune,T30,26-35,Male,22.4,UPI,Pending
+INV004926,2024-05-12,148569,SIP,42430,Karnataka,Mysore,B30,36-45,Male,45.3,UPI,Pending
+INV001220,2024-05-12,101208,SIP,1025,Punjab,Chandigarh,T30,36-45,Male,48.3,UPI,Pending
+INV003070,2024-05-12,119094,SIP,15439,West Bengal,Kolkata,T30,26-35,Male,23.7,Net Banking,Pending
+INV002671,2024-06-12,125497,SIP,2013,Madhya Pradesh,Indore,T30,18-25,Male,6.3,Cheque,Pending
+INV003049,2024-06-12,120506,Lumpsum,52772,Gujarat,Ahmedabad,T30,26-35,Male,15.5,Net Banking,Pending
+INV003535,2024-06-12,149323,SIP,49766,Maharashtra,Nashik,B30,26-35,Male,12.5,UPI,Pending
+INV001532,2024-07-12,120843,Lumpsum,36809,Madhya Pradesh,Bhopal,B30,36-45,Female,39.5,Cheque,Pending
+INV001955,2024-07-12,102886,SIP,16007,Madhya Pradesh,Bhopal,B30,26-35,Female,16.4,UPI,Pending
+INV004625,2024-07-12,120507,Redemption,347776,Tamil Nadu,Coimbatore,B30,18-25,Male,6.6,Mandate,Pending
+INV000140,2024-07-12,118632,Redemption,362794,Punjab,Amritsar,B30,56+,Male,74.0,Net Banking,Pending
+INV001225,2024-07-12,120844,Lumpsum,215609,Karnataka,Mysore,B30,26-35,Male,16.5,Net Banking,Pending
+INV003970,2024-07-12,149322,Lumpsum,236687,Telangana,Hyderabad,T30,18-25,Male,4.1,UPI,Pending
+INV000512,2024-07-12,100025,SIP,23773,Punjab,Amritsar,B30,46-55,Male,82.6,UPI,Pending
+INV003505,2024-08-12,119093,SIP,6924,West Bengal,Kolkata,T30,56+,Female,53.5,Cheque,Pending
+INV002587,2024-08-12,119094,SIP,4799,West Bengal,Kolkata,T30,18-25,Male,7.2,UPI,Pending
+INV004250,2024-08-12,102886,Lumpsum,429605,Haryana,Gurugram,T30,26-35,Female,6.4,Cheque,Pending
+INV000701,2024-08-12,119094,SIP,887,West Bengal,Kolkata,T30,36-45,Female,55.6,Cheque,Pending
+INV004904,2024-09-12,119092,SIP,11161,Tamil Nadu,Chennai,T30,26-35,Female,8.6,Mandate,Pending
+INV004303,2024-09-12,149323,Lumpsum,297461,Punjab,Chandigarh,T30,26-35,Male,24.4,Net Banking,Pending
+INV004303,2024-09-12,149323,Redemption,136433,Punjab,Chandigarh,T30,26-35,Male,24.4,Mandate,Pending
+INV001917,2024-09-12,119551,SIP,2289,Telangana,Hyderabad,T30,26-35,Male,22.9,Net Banking,Pending
+INV001244,2024-09-12,125498,SIP,13419,Uttar Pradesh,Agra,B30,26-35,Male,20.0,Cheque,Pending
+INV003219,2024-09-12,119551,SIP,21444,Maharashtra,Pune,T30,46-55,Male,57.8,Net Banking,Pending
+INV002524,2024-09-12,120841,SIP,28916,Rajasthan,Udaipur,B30,46-55,Male,72.9,Net Banking,Pending
+INV004032,2024-10-12,118633,Lumpsum,198613,West Bengal,Kolkata,T30,46-55,Male,55.5,Cheque,Pending
+INV000721,2024-10-12,149323,SIP,8929,Maharashtra,Nashik,B30,36-45,Male,59.1,Cheque,Pending
+INV003161,2024-10-12,119092,SIP,2085,Uttar Pradesh,Kanpur,B30,36-45,Female,30.2,UPI,Pending
+INV001197,2024-11-12,118636,Lumpsum,45454,West Bengal,Kolkata,T30,36-45,Female,29.6,Mandate,Pending
+INV002841,2024-11-12,148569,SIP,4931,Uttar Pradesh,Kanpur,B30,26-35,Male,13.2,UPI,Pending
+INV000429,2024-12-12,119551,SIP,4314,Gujarat,Surat,T30,36-45,Female,41.7,UPI,Pending
+INV003025,2024-12-12,100016,Redemption,382660,Gujarat,Surat,T30,26-35,Female,11.9,UPI,Pending
+INV000793,2024-12-12,118635,Lumpsum,76837,West Bengal,Kolkata,T30,26-35,Female,8.4,Cheque,Pending
+INV002206,2024-12-12,120844,SIP,7543,Tamil Nadu,Chennai,T30,18-25,Male,7.7,Mandate,Pending
+INV000970,2024-12-12,119095,SIP,2236,Tamil Nadu,Coimbatore,B30,46-55,Male,28.8,Net Banking,Pending
+INV004655,2025-01-01,118632,Lumpsum,17764,Telangana,Hyderabad,T30,36-45,Male,19.7,Net Banking,Pending
+INV004848,2025-01-01,102886,SIP,2565,Haryana,Gurugram,T30,26-35,Male,15.6,Mandate,Pending
+INV002726,2025-01-01,120841,Lumpsum,450911,Gujarat,Ahmedabad,T30,36-45,Male,16.9,Cheque,Pending
+INV002125,2025-01-01,118634,SIP,2247,Haryana,Faridabad,B30,26-35,Female,7.9,Mandate,Pending
+INV002980,2025-01-01,119599,SIP,2417,Maharashtra,Pune,T30,26-35,Male,22.4,Cheque,Pending
+INV004959,2025-01-01,102886,SIP,6851,Delhi,New Delhi,T30,18-25,Female,5.8,UPI,Pending
+INV001152,2025-01-01,118633,SIP,6958,Punjab,Amritsar,B30,56+,Male,61.7,Mandate,Pending
+INV004003,2025-02-01,125498,Lumpsum,365784,West Bengal,Kolkata,T30,26-35,Male,9.5,Net Banking,Pending
+INV001037,2025-02-01,120503,SIP,22350,Haryana,Faridabad,B30,36-45,Female,41.8,Cheque,Pending
+INV002334,2025-02-01,101207,Lumpsum,433686,Gujarat,Surat,T30,56+,Male,40.4,Cheque,Pending
+INV000469,2025-02-01,149324,Lumpsum,373576,Tamil Nadu,Coimbatore,B30,18-25,Male,4.7,Net Banking,Pending
+INV003292,2025-02-01,148567,Redemption,144200,Uttar Pradesh,Kanpur,B30,56+,Female,55.0,Cheque,Pending
+INV001629,2025-02-01,118635,SIP,540,Madhya Pradesh,Indore,T30,26-35,Male,15.0,Net Banking,Pending
+INV000144,2025-03-01,100033,SIP,8777,Delhi,Noida,T30,26-35,Male,19.1,UPI,Pending
+INV002600,2025-03-01,119599,Lumpsum,267253,Madhya Pradesh,Bhopal,B30,36-45,Female,54.1,Cheque,Pending
+INV003354,2025-03-01,120507,Lumpsum,68361,Punjab,Chandigarh,T30,46-55,Male,48.5,Cheque,Pending
+INV001843,2025-03-01,119599,SIP,495,West Bengal,Kolkata,T30,46-55,Male,51.9,Net Banking,Pending
+INV004962,2025-03-01,120503,Redemption,439134,Uttar Pradesh,Agra,B30,18-25,Male,6.7,Mandate,Pending
+INV003643,2025-03-01,119120,Lumpsum,38020,Telangana,Hyderabad,T30,36-45,Male,48.4,Cheque,Pending
+INV000201,2025-03-01,118635,SIP,5213,Madhya Pradesh,Indore,T30,46-55,Male,87.0,Mandate,Pending
+INV001920,2025-04-01,149324,SIP,524,Madhya Pradesh,Indore,T30,36-45,Female,24.5,Mandate,Pending
+INV003948,2025-04-01,119598,SIP,2231,Madhya Pradesh,Indore,T30,18-25,Female,7.5,Mandate,Pending
+INV003598,2025-04-01,148569,SIP,3351,Delhi,Gurugram,T30,26-35,Female,12.7,Net Banking,Pending
+INV003405,2025-04-01,118636,SIP,2315,Rajasthan,Jaipur,T30,26-35,Male,11.5,Mandate,Pending
+INV004392,2025-05-01,119552,Lumpsum,85603,West Bengal,Kolkata,T30,18-25,Male,6.7,UPI,Pending
+INV001308,2025-05-01,120505,SIP,7535,Rajasthan,Jaipur,T30,36-45,Male,19.3,Net Banking,Pending
+INV002935,2025-05-01,119599,SIP,3500,Madhya Pradesh,Indore,T30,18-25,Male,5.6,UPI,Pending
+INV000209,2025-05-01,148568,SIP,503,Haryana,Faridabad,B30,18-25,Female,5.7,Net Banking,Pending
+INV000769,2025-05-01,120504,SIP,4520,West Bengal,Kolkata,T30,36-45,Male,41.1,UPI,Pending
+INV004466,2025-05-01,120503,Lumpsum,455178,Gujarat,Surat,T30,18-25,Female,3.7,Cheque,Pending
+INV001777,2025-05-01,100016,SIP,1114,West Bengal,Kolkata,T30,18-25,Female,7.6,Cheque,Pending
+INV004272,2025-05-01,120506,Redemption,484878,Madhya Pradesh,Bhopal,B30,46-55,Female,25.5,Net Banking,Pending
+INV001894,2025-06-01,100033,Lumpsum,235087,Delhi,New Delhi,T30,26-35,Male,21.1,UPI,Pending
+INV002664,2025-06-01,125497,SIP,7551,Karnataka,Bangalore,T30,26-35,Male,17.3,Net Banking,Pending
+INV003569,2025-06-01,120505,SIP,10709,Delhi,Gurugram,T30,46-55,Male,65.1,Net Banking,Pending
+INV000981,2025-06-01,118636,SIP,51527,West Bengal,Kolkata,T30,36-45,Female,59.7,Net Banking,Pending
+INV000168,2025-07-01,119095,Lumpsum,138871,Rajasthan,Jaipur,T30,26-35,Male,9.7,Mandate,Pending
+INV004295,2025-07-01,118636,SIP,20702,Karnataka,Bangalore,T30,36-45,Male,50.6,UPI,Pending
+INV003168,2025-07-01,100033,SIP,9929,Uttar Pradesh,Lucknow,T30,18-25,Male,5.1,Cheque,Pending
+INV002510,2025-07-01,120506,SIP,3031,Karnataka,Mysore,B30,36-45,Male,32.6,Mandate,Pending
+INV004639,2025-07-01,100016,SIP,2511,Rajasthan,Jaipur,T30,18-25,Female,6.0,UPI,Pending
+INV000480,2025-08-01,101206,Lumpsum,275788,Maharashtra,Mumbai,T30,18-25,Male,6.2,Net Banking,Pending
+INV003220,2025-09-01,118635,Redemption,372262,Madhya Pradesh,Bhopal,B30,26-35,Male,7.6,Mandate,Pending
+INV003736,2025-09-01,148568,Redemption,136024,Karnataka,Mysore,B30,18-25,Male,4.9,UPI,Pending
+INV004576,2025-09-01,118636,SIP,2685,Rajasthan,Jaipur,T30,46-55,Male,54.5,Net Banking,Pending
+INV000215,2025-10-01,120841,Redemption,108925,Maharashtra,Nashik,B30,26-35,Female,18.3,UPI,Pending
+INV003040,2025-10-01,125498,SIP,4574,Karnataka,Bangalore,T30,26-35,Female,15.3,Cheque,Pending
+INV001624,2025-11-01,102885,Lumpsum,190978,Uttar Pradesh,Lucknow,T30,26-35,Female,18.4,Net Banking,Pending
+INV001591,2025-11-01,149323,Redemption,175990,Rajasthan,Jaipur,T30,56+,Male,28.1,Mandate,Pending
+INV001584,2025-11-01,148569,SIP,543,Maharashtra,Nashik,B30,26-35,Male,10.0,Cheque,Pending
+INV004504,2025-12-01,100033,Lumpsum,401659,Telangana,Hyderabad,T30,46-55,Male,46.3,UPI,Pending
+INV004802,2025-12-01,120503,Redemption,433281,Uttar Pradesh,Kanpur,B30,26-35,Male,20.9,Mandate,Pending
+INV003494,2025-12-01,101207,SIP,2879,Punjab,Chandigarh,T30,26-35,Female,18.6,UPI,Pending
+INV002824,2025-12-01,102887,SIP,1126,Rajasthan,Jaipur,T30,56+,Male,42.5,Cheque,Pending
+INV001072,2025-12-01,100033,SIP,8415,Rajasthan,Udaipur,B30,26-35,Female,7.3,Mandate,Pending
+INV000331,2025-12-01,100016,SIP,552,Madhya Pradesh,Indore,T30,36-45,Male,15.5,Net Banking,Pending
+INV000285,2025-12-01,100025,Lumpsum,354054,Madhya Pradesh,Indore,T30,18-25,Female,3.6,Mandate,Pending
+INV000782,2025-12-01,118636,SIP,953,Telangana,Hyderabad,T30,18-25,Male,4.4,UPI,Pending
+INV003435,2025-01-02,102886,SIP,852,Maharashtra,Nashik,B30,26-35,Female,17.8,Mandate,Pending
+INV003121,2025-01-02,149324,Redemption,58902,Telangana,Hyderabad,T30,36-45,Male,13.7,Mandate,Pending
+INV000513,2025-01-02,119095,SIP,8670,Telangana,Hyderabad,T30,26-35,Male,12.8,Net Banking,Pending
+INV000449,2025-02-02,118633,SIP,24328,Haryana,Faridabad,B30,18-25,Male,6.8,UPI,Pending
+INV001967,2025-02-02,118633,Lumpsum,458789,Rajasthan,Jaipur,T30,26-35,Male,17.9,Cheque,Pending
+INV003017,2025-02-02,101206,SIP,1003,West Bengal,Kolkata,T30,56+,Male,75.3,Mandate,Pending
+INV000480,2025-02-02,119095,SIP,5031,Maharashtra,Mumbai,T30,18-25,Male,6.2,Cheque,Pending
+INV002891,2025-02-02,100016,SIP,2723,Haryana,Faridabad,B30,36-45,Female,56.5,Mandate,Pending
+INV002119,2025-02-02,119094,SIP,8327,Tamil Nadu,Coimbatore,B30,26-35,Female,11.8,Mandate,Pending
+INV000119,2025-03-02,118632,SIP,4658,Rajasthan,Jaipur,T30,26-35,Female,16.8,Net Banking,Pending
+INV004342,2025-03-02,118632,SIP,4492,Tamil Nadu,Coimbatore,B30,46-55,Female,22.1,Mandate,Pending
+INV001562,2025-03-02,101207,SIP,2237,Delhi,Noida,T30,26-35,Male,7.0,Mandate,Pending
+INV000531,2025-03-02,119120,SIP,17183,Delhi,Gurugram,T30,56+,Male,64.9,Cheque,Pending
+INV004481,2025-04-02,119095,Lumpsum,9073,Rajasthan,Jaipur,T30,46-55,Male,60.1,Net Banking,Pending
+INV003557,2025-04-02,119599,SIP,28997,Karnataka,Bangalore,T30,46-55,Female,81.8,Mandate,Pending
+INV003374,2025-04-02,149324,SIP,20353,Karnataka,Mysore,B30,26-35,Male,15.8,Net Banking,Pending
+INV001778,2025-05-02,120505,SIP,4838,Maharashtra,Mumbai,T30,26-35,Male,9.7,UPI,Pending
+INV000810,2025-05-02,120506,SIP,24032,Rajasthan,Jaipur,T30,26-35,Male,11.2,Cheque,Pending
+INV000621,2025-05-02,100033,Lumpsum,295778,Rajasthan,Udaipur,B30,56+,Female,45.8,Mandate,Pending
+INV004286,2025-05-02,148567,Lumpsum,142276,Rajasthan,Udaipur,B30,36-45,Female,56.0,Mandate,Pending
+INV003744,2025-06-02,118636,Redemption,499035,Karnataka,Mysore,B30,18-25,Female,4.1,Mandate,Pending
+INV003065,2025-06-02,119551,SIP,8669,Uttar Pradesh,Kanpur,B30,46-55,Male,27.9,Cheque,Pending
+INV004784,2025-06-02,100016,SIP,1761,Uttar Pradesh,Lucknow,T30,26-35,Female,15.8,Net Banking,Pending
+INV003273,2025-06-02,118634,SIP,26514,Haryana,Faridabad,B30,36-45,Male,18.3,UPI,Pending
+INV001751,2025-06-02,125497,Lumpsum,238625,Tamil Nadu,Coimbatore,B30,18-25,Male,6.8,Net Banking,Pending
+INV004167,2025-06-02,119093,SIP,2177,Haryana,Gurugram,T30,36-45,Male,59.7,Net Banking,Pending
+INV001251,2025-07-02,120507,Lumpsum,336463,Punjab,Chandigarh,T30,26-35,Female,11.7,Cheque,Pending
+INV000166,2025-07-02,118635,SIP,547,Telangana,Hyderabad,T30,26-35,Male,24.4,Net Banking,Pending
+INV001496,2025-07-02,119120,SIP,2881,West Bengal,Kolkata,T30,18-25,Male,4.5,Net Banking,Pending
+INV002643,2025-08-02,120842,SIP,9128,Telangana,Hyderabad,T30,36-45,Male,29.2,Mandate,Pending
+INV002458,2025-08-02,148568,SIP,2541,West Bengal,Kolkata,T30,18-25,Male,7.1,Net Banking,Pending
+INV002136,2025-08-02,120505,Lumpsum,302941,Punjab,Chandigarh,T30,18-25,Male,5.3,Cheque,Pending
+INV002363,2025-08-02,119551,Lumpsum,137392,Punjab,Chandigarh,T30,26-35,Male,12.7,Net Banking,Pending
+INV002528,2025-09-02,149323,SIP,4398,Gujarat,Ahmedabad,T30,46-55,Male,16.3,Cheque,Pending
+INV004477,2025-09-02,102885,SIP,1143,Delhi,Gurugram,T30,46-55,Female,88.3,Mandate,Pending
+INV001455,2025-09-02,120503,SIP,9226,Madhya Pradesh,Indore,T30,36-45,Male,26.8,Cheque,Pending
+INV003244,2025-10-02,119120,SIP,13232,Telangana,Hyderabad,T30,26-35,Female,21.1,Net Banking,Pending
+INV004841,2025-10-02,120503,Lumpsum,375604,West Bengal,Kolkata,T30,26-35,Male,21.4,Cheque,Pending
+INV003552,2025-10-02,120844,SIP,2577,Gujarat,Surat,T30,26-35,Male,17.0,Cheque,Pending
+INV000066,2025-11-02,149323,Redemption,363947,Haryana,Faridabad,B30,56+,Male,64.2,Mandate,Pending
+INV003268,2025-11-02,120507,Redemption,31924,Punjab,Amritsar,B30,26-35,Male,7.1,UPI,Pending
+INV002348,2025-11-02,120507,Lumpsum,464688,Uttar Pradesh,Agra,B30,26-35,Male,13.4,Net Banking,Pending
+INV000750,2025-11-02,119551,Redemption,317892,Delhi,New Delhi,T30,26-35,Male,20.9,Cheque,Pending
+INV003641,2025-11-02,125497,SIP,4633,Telangana,Hyderabad,T30,26-35,Female,13.1,UPI,Pending
+INV002572,2025-11-02,102885,SIP,5275,Rajasthan,Jaipur,T30,56+,Male,19.5,Cheque,Pending
+INV003888,2025-11-02,101207,Lumpsum,458238,Telangana,Hyderabad,T30,56+,Female,8.6,Cheque,Pending
+INV003577,2025-11-02,149322,SIP,16202,Punjab,Amritsar,B30,26-35,Female,22.7,Net Banking,Pending
+INV000436,2025-11-02,101207,SIP,1103,Rajasthan,Jaipur,T30,26-35,Male,14.4,Cheque,Pending
+INV003037,2025-12-02,118634,SIP,2125,Telangana,Hyderabad,T30,18-25,Female,7.6,Net Banking,Pending
+INV000515,2025-12-02,149323,Lumpsum,318684,Delhi,Noida,T30,18-25,Male,5.1,Mandate,Pending
+INV003738,2025-01-03,120841,Lumpsum,337312,Delhi,Noida,T30,26-35,Male,19.0,Cheque,Pending
+INV001955,2025-01-03,149323,SIP,14958,Madhya Pradesh,Bhopal,B30,26-35,Female,16.4,Cheque,Pending
+INV001443,2025-01-03,119094,SIP,1994,Uttar Pradesh,Kanpur,B30,46-55,Female,79.8,Cheque,Pending
+INV004736,2025-01-03,120844,Lumpsum,421462,Tamil Nadu,Chennai,T30,36-45,Male,19.7,UPI,Pending
+INV003734,2025-01-03,119093,Redemption,258331,Tamil Nadu,Coimbatore,B30,56+,Male,70.3,Net Banking,Pending
+INV003493,2025-01-03,119093,SIP,4247,Gujarat,Surat,T30,18-25,Male,4.2,UPI,Pending
+INV000837,2025-01-03,119094,SIP,3173,Telangana,Hyderabad,T30,56+,Male,9.8,Cheque,Pending
+INV002514,2025-01-03,118632,SIP,4795,Rajasthan,Udaipur,B30,18-25,Male,7.5,Cheque,Pending
+INV001276,2025-01-03,120503,SIP,3150,Rajasthan,Jaipur,T30,56+,Male,46.2,Mandate,Pending
+INV004691,2025-01-03,148569,Lumpsum,453805,Delhi,Noida,T30,26-35,Male,14.5,Cheque,Pending
+INV004681,2025-02-03,119551,Lumpsum,77403,Haryana,Faridabad,B30,26-35,Female,19.0,Net Banking,Pending
+INV001628,2025-02-03,102887,SIP,10148,Rajasthan,Jaipur,T30,36-45,Female,45.6,Net Banking,Pending
+INV004605,2025-02-03,148569,SIP,2831,Maharashtra,Nashik,B30,36-45,Male,17.8,Mandate,Pending
+INV003528,2025-03-03,119094,SIP,8256,Madhya Pradesh,Bhopal,B30,18-25,Female,3.6,UPI,Pending
+INV003970,2025-03-03,120842,SIP,2001,Telangana,Hyderabad,T30,18-25,Male,4.1,Net Banking,Pending
+INV004058,2025-03-03,119093,Redemption,84644,Tamil Nadu,Chennai,T30,26-35,Male,22.5,Net Banking,Pending
+INV002459,2025-03-03,102885,Lumpsum,29788,Rajasthan,Udaipur,B30,18-25,Female,5.2,Net Banking,Pending
+INV000980,2025-03-03,119599,SIP,55062,West Bengal,Kolkata,T30,18-25,Female,7.3,UPI,Pending
+INV000930,2025-03-03,125498,SIP,2980,Rajasthan,Udaipur,B30,18-25,Female,4.1,Mandate,Pending
+INV002748,2025-04-03,149323,Lumpsum,505062,Punjab,Amritsar,B30,26-35,Male,7.8,Mandate,Pending
+INV000024,2025-04-03,100025,SIP,3534,Delhi,Gurugram,T30,36-45,Female,27.0,Net Banking,Pending
+INV004824,2025-04-03,101206,Lumpsum,75106,Uttar Pradesh,Agra,B30,26-35,Male,15.3,Cheque,Pending
+INV000395,2025-04-03,120504,SIP,501,Delhi,Noida,T30,18-25,Male,3.4,Cheque,Pending
+INV004606,2025-04-03,149323,SIP,1119,Gujarat,Surat,T30,36-45,Male,57.2,Net Banking,Pending
+INV004765,2025-04-03,148569,Lumpsum,49602,Haryana,Gurugram,T30,26-35,Male,10.4,Net Banking,Pending
+INV000238,2025-05-03,118634,Redemption,341749,Telangana,Hyderabad,T30,36-45,Male,26.3,Mandate,Pending
+INV002874,2025-05-03,118636,SIP,2243,Punjab,Chandigarh,T30,56+,Female,15.0,UPI,Pending
+INV002775,2025-05-03,120842,Lumpsum,386762,Haryana,Faridabad,B30,18-25,Female,5.9,Mandate,Pending
+INV000722,2025-05-03,148567,Redemption,282297,Punjab,Chandigarh,T30,26-35,Female,8.1,Cheque,Pending
+INV003022,2025-05-03,120504,SIP,2552,Telangana,Hyderabad,T30,46-55,Male,60.2,Cheque,Pending
+INV003765,2025-05-03,120843,SIP,2828,Uttar Pradesh,Kanpur,B30,26-35,Male,11.1,Cheque,Pending
+INV002849,2025-05-03,101207,Redemption,274726,Madhya Pradesh,Indore,T30,26-35,Male,21.3,Mandate,Pending
+INV003524,2025-05-03,148569,Lumpsum,269754,Telangana,Hyderabad,T30,36-45,Male,12.5,Cheque,Pending
+INV000413,2025-05-03,149322,SIP,538,Haryana,Gurugram,T30,36-45,Female,49.8,UPI,Pending
+INV003462,2025-05-03,119551,Redemption,364569,Rajasthan,Jaipur,T30,26-35,Female,24.3,UPI,Pending
+INV002553,2025-05-03,149323,Redemption,145273,Gujarat,Ahmedabad,T30,36-45,Female,47.8,Net Banking,Pending
+INV000262,2025-05-03,120506,Lumpsum,177198,Telangana,Hyderabad,T30,36-45,Male,47.6,UPI,Pending
+INV003201,2025-06-03,101206,SIP,8664,Rajasthan,Jaipur,T30,36-45,Female,12.2,Cheque,Pending
+INV002784,2025-06-03,119095,SIP,17389,Karnataka,Mysore,B30,26-35,Male,17.7,Net Banking,Pending
+INV000030,2025-06-03,119094,SIP,2212,Delhi,Noida,T30,18-25,Female,5.1,Mandate,Pending
+INV001228,2025-07-03,120506,Lumpsum,586007,Karnataka,Bangalore,T30,36-45,Female,29.8,Net Banking,Pending
+INV002341,2025-07-03,119095,SIP,27951,West Bengal,Kolkata,T30,36-45,Female,50.8,UPI,Pending
+INV002095,2025-07-03,120504,Redemption,416451,Punjab,Amritsar,B30,26-35,Male,9.2,Net Banking,Pending
+INV002591,2025-07-03,148568,SIP,14284,Gujarat,Ahmedabad,T30,18-25,Male,3.7,Net Banking,Pending
+INV004602,2025-07-03,118636,SIP,5273,Delhi,Noida,T30,26-35,Female,9.4,Mandate,Pending
+INV002106,2025-07-03,100016,SIP,4803,Uttar Pradesh,Lucknow,T30,26-35,Male,20.8,UPI,Pending
+INV003789,2025-08-03,118632,Lumpsum,426310,Rajasthan,Udaipur,B30,36-45,Male,29.9,Cheque,Pending
+INV003406,2025-08-03,120504,SIP,25965,Madhya Pradesh,Bhopal,B30,26-35,Male,21.2,Net Banking,Pending
+INV002137,2025-08-03,118635,SIP,7614,Tamil Nadu,Coimbatore,B30,36-45,Male,17.6,Net Banking,Pending
+INV002765,2025-08-03,120843,SIP,438,Uttar Pradesh,Lucknow,T30,36-45,Male,57.6,Net Banking,Pending
+INV003602,2025-08-03,118634,Redemption,396946,Maharashtra,Nashik,B30,46-55,Male,75.4,UPI,Pending
+INV000723,2025-08-03,100025,SIP,820,Madhya Pradesh,Indore,T30,46-55,Female,31.4,Mandate,Pending
+INV000160,2025-08-03,120503,Redemption,279685,Tamil Nadu,Chennai,T30,36-45,Female,26.8,Cheque,Pending
+INV004576,2025-08-03,120506,SIP,3281,Rajasthan,Jaipur,T30,46-55,Male,54.5,Mandate,Pending
+INV001224,2025-09-03,101206,Redemption,70126,West Bengal,Kolkata,T30,18-25,Female,6.8,Cheque,Pending
+INV001286,2025-09-03,119552,SIP,24662,Maharashtra,Pune,T30,36-45,Male,44.6,Mandate,Pending
+INV000556,2025-09-03,119120,SIP,27034,Rajasthan,Udaipur,B30,18-25,Male,7.2,UPI,Pending
+INV000887,2025-09-03,148568,Redemption,264892,Tamil Nadu,Coimbatore,B30,36-45,Male,53.9,UPI,Pending
+INV002347,2025-10-03,119599,SIP,3131,Delhi,New Delhi,T30,26-35,Female,6.5,Cheque,Pending
+INV003267,2025-10-03,100016,Lumpsum,282899,Rajasthan,Udaipur,B30,36-45,Male,29.9,Mandate,Pending
+INV004803,2025-10-03,149323,Redemption,203564,Haryana,Gurugram,T30,18-25,Female,7.7,Net Banking,Pending
+INV003128,2025-10-03,125498,SIP,1886,Uttar Pradesh,Kanpur,B30,18-25,Female,7.7,Cheque,Pending
+INV004636,2025-10-03,120844,SIP,57199,Uttar Pradesh,Kanpur,B30,18-25,Female,5.0,Mandate,Pending
+INV000452,2025-10-03,120505,Lumpsum,22531,Tamil Nadu,Coimbatore,B30,26-35,Male,18.1,Mandate,Pending
+INV003026,2025-10-03,119551,Redemption,396168,Madhya Pradesh,Bhopal,B30,36-45,Female,25.7,Cheque,Pending
+INV001341,2025-10-03,102886,SIP,2304,Madhya Pradesh,Indore,T30,46-55,Male,89.7,Mandate,Pending
+INV001653,2025-10-03,119551,Lumpsum,95036,Maharashtra,Mumbai,T30,36-45,Male,45.4,Cheque,Pending
+INV002353,2025-10-03,100016,SIP,44810,West Bengal,Kolkata,T30,46-55,Male,40.5,Net Banking,Pending
+INV003983,2025-11-03,120503,Lumpsum,211215,Haryana,Faridabad,B30,26-35,Female,22.3,UPI,Pending
+INV001241,2025-11-03,101207,Lumpsum,62894,Tamil Nadu,Chennai,T30,36-45,Female,18.3,Cheque,Pending
+INV001070,2025-11-03,119598,SIP,44226,Tamil Nadu,Coimbatore,B30,26-35,Male,11.9,UPI,Pending
+INV002092,2025-11-03,149324,Lumpsum,82519,Punjab,Amritsar,B30,18-25,Male,7.7,Cheque,Pending
+INV003778,2025-11-03,100016,SIP,4471,Tamil Nadu,Chennai,T30,36-45,Male,59.4,Mandate,Pending
+INV002774,2025-12-03,149324,SIP,47775,Haryana,Gurugram,T30,36-45,Male,58.4,Cheque,Pending
+INV000356,2025-12-03,119598,SIP,8925,Haryana,Faridabad,B30,56+,Male,71.7,Net Banking,Pending
+INV001642,2025-12-03,120844,Redemption,186881,Rajasthan,Jaipur,T30,56+,Female,20.5,Net Banking,Pending
+INV000974,2025-12-03,120843,SIP,5423,Maharashtra,Mumbai,T30,46-55,Male,88.6,UPI,Pending
+INV000754,2025-12-03,148568,Redemption,93826,West Bengal,Kolkata,T30,26-35,Male,8.0,UPI,Pending
+INV002787,2025-12-03,118632,SIP,3245,Uttar Pradesh,Kanpur,B30,18-25,Male,4.8,Net Banking,Pending
+INV000930,2025-12-03,119092,Lumpsum,206748,Rajasthan,Udaipur,B30,18-25,Female,4.1,Cheque,Pending
+INV004205,2025-12-03,119552,SIP,2308,Telangana,Hyderabad,T30,56+,Female,56.9,UPI,Pending
+INV000929,2025-12-03,120841,SIP,2317,West Bengal,Kolkata,T30,36-45,Female,27.7,Net Banking,Pending
+INV003460,2025-01-04,100033,SIP,2260,Delhi,New Delhi,T30,26-35,Male,14.6,Net Banking,Pending
+INV000393,2025-01-04,100033,Redemption,435535,Maharashtra,Mumbai,T30,36-45,Male,53.1,UPI,Pending
+INV004463,2025-01-04,119598,Redemption,493034,Karnataka,Bangalore,T30,26-35,Female,16.1,Cheque,Pending
+INV000255,2025-01-04,119599,Lumpsum,421584,Haryana,Gurugram,T30,26-35,Female,19.9,UPI,Pending
+INV004153,2025-02-04,119551,SIP,28521,Uttar Pradesh,Agra,B30,46-55,Male,96.3,Mandate,Pending
+INV000394,2025-02-04,100025,Redemption,308623,Maharashtra,Mumbai,T30,26-35,Male,12.2,Mandate,Pending
+INV003047,2025-03-04,125497,SIP,16323,Maharashtra,Mumbai,T30,46-55,Male,40.0,Cheque,Pending
+INV003868,2025-03-04,118634,SIP,13662,Gujarat,Surat,T30,36-45,Male,25.8,Net Banking,Pending
+INV004785,2025-03-04,119551,SIP,6466,Punjab,Amritsar,B30,26-35,Female,14.5,UPI,Pending
+INV001334,2025-03-04,102887,SIP,936,Punjab,Amritsar,B30,36-45,Male,38.6,UPI,Pending
+INV002218,2025-03-04,101207,Lumpsum,343828,Punjab,Amritsar,B30,36-45,Male,52.7,Cheque,Pending
+INV002590,2025-03-04,125498,SIP,2287,West Bengal,Kolkata,T30,36-45,Male,45.1,Cheque,Pending
+INV003120,2025-03-04,118634,Lumpsum,296566,Punjab,Amritsar,B30,26-35,Male,19.1,Net Banking,Pending
+INV002208,2025-03-04,148569,SIP,8125,Punjab,Chandigarh,T30,56+,Male,61.1,Cheque,Pending
+INV002351,2025-03-04,120505,SIP,3459,Gujarat,Ahmedabad,T30,36-45,Male,18.9,Net Banking,Pending
+INV003534,2025-03-04,118634,SIP,8942,Madhya Pradesh,Indore,T30,46-55,Male,75.7,Net Banking,Pending
+INV000251,2025-03-04,120844,Redemption,320615,Haryana,Faridabad,B30,26-35,Male,19.4,UPI,Pending
+INV003028,2025-03-04,100016,SIP,15034,Tamil Nadu,Chennai,T30,26-35,Female,12.8,Cheque,Pending
+INV003004,2025-04-04,148568,Lumpsum,55108,Tamil Nadu,Chennai,T30,46-55,Female,34.6,UPI,Pending
+INV002436,2025-04-04,119598,SIP,1725,Gujarat,Surat,T30,46-55,Male,28.8,Mandate,Pending
+INV002593,2025-04-04,119095,SIP,454,Madhya Pradesh,Indore,T30,36-45,Male,36.5,UPI,Pending
+INV002402,2025-04-04,119095,SIP,4690,Uttar Pradesh,Lucknow,T30,46-55,Male,55.5,Cheque,Pending
+INV003331,2025-04-04,118636,SIP,4582,Karnataka,Bangalore,T30,26-35,Female,7.1,Cheque,Pending
+INV004661,2025-04-04,119599,SIP,7630,Maharashtra,Nashik,B30,26-35,Male,9.8,UPI,Pending
+INV004871,2025-05-04,120504,SIP,2290,Punjab,Chandigarh,T30,26-35,Male,9.2,Cheque,Pending
+INV002534,2025-05-04,102885,Redemption,264852,Madhya Pradesh,Indore,T30,46-55,Male,31.0,UPI,Pending
+INV000441,2025-05-04,125497,SIP,5801,Tamil Nadu,Chennai,T30,26-35,Female,8.3,Cheque,Pending
+INV001904,2025-05-04,119598,Redemption,98699,West Bengal,Kolkata,T30,36-45,Female,55.0,Net Banking,Pending
+INV002189,2025-05-04,100033,Lumpsum,162832,Uttar Pradesh,Lucknow,T30,36-45,Male,37.4,UPI,Pending
+INV001311,2025-05-04,118636,SIP,1788,Telangana,Hyderabad,T30,26-35,Male,20.9,Cheque,Pending
+INV000418,2025-05-04,120843,Lumpsum,387280,Rajasthan,Jaipur,T30,26-35,Female,13.6,UPI,Pending
+INV002111,2025-05-04,120504,SIP,6651,Telangana,Hyderabad,T30,36-45,Female,29.2,Mandate,Pending
+INV000994,2025-05-04,119094,Lumpsum,67103,Maharashtra,Pune,T30,26-35,Female,6.1,Net Banking,Pending
+INV001509,2025-05-04,120503,SIP,1882,West Bengal,Kolkata,T30,18-25,Male,8.0,Mandate,Pending
+INV000403,2025-05-04,119094,Lumpsum,446276,Rajasthan,Jaipur,T30,18-25,Female,7.7,Cheque,Pending
+INV001180,2025-06-04,120506,SIP,2950,Telangana,Hyderabad,T30,26-35,Male,10.5,Cheque,Pending
+INV004452,2025-06-04,100033,Redemption,378854,Rajasthan,Udaipur,B30,26-35,Male,17.6,Cheque,Pending
+INV002541,2025-06-04,148569,Lumpsum,277250,Karnataka,Mysore,B30,46-55,Male,63.8,Mandate,Pending
+INV001870,2025-06-04,118632,SIP,59998,Madhya Pradesh,Indore,T30,26-35,Male,19.3,Net Banking,Pending
+INV003329,2025-06-04,119095,SIP,22411,Madhya Pradesh,Indore,T30,56+,Male,25.2,Mandate,Pending
+INV003734,2025-07-04,119092,SIP,412,Tamil Nadu,Coimbatore,B30,56+,Male,70.3,Cheque,Pending
+INV003920,2025-07-04,118635,Redemption,339906,Punjab,Chandigarh,T30,26-35,Male,20.3,Mandate,Pending
+INV001867,2025-08-04,149324,Lumpsum,350738,Rajasthan,Jaipur,T30,26-35,Male,22.1,Mandate,Pending
+INV004868,2025-08-04,100016,SIP,9366,Karnataka,Bangalore,T30,36-45,Male,49.4,Mandate,Pending
+INV001300,2025-08-04,148567,Redemption,245122,Uttar Pradesh,Agra,B30,36-45,Female,53.8,Mandate,Pending
+INV003211,2025-08-04,120842,SIP,43293,Uttar Pradesh,Lucknow,T30,36-45,Male,55.1,UPI,Pending
+INV003412,2025-08-04,120842,Lumpsum,72438,Rajasthan,Jaipur,T30,18-25,Male,7.8,Net Banking,Pending
+INV003516,2025-08-04,120841,SIP,9931,Delhi,Gurugram,T30,36-45,Female,14.0,Cheque,Pending
+INV002961,2025-09-04,118635,SIP,2631,Gujarat,Ahmedabad,T30,26-35,Male,13.0,Mandate,Pending
+INV002307,2025-09-04,119599,SIP,28161,Gujarat,Ahmedabad,T30,26-35,Male,24.2,Mandate,Pending
+INV004034,2025-09-04,102886,Redemption,338703,Karnataka,Mysore,B30,46-55,Male,71.0,Net Banking,Pending
+INV000493,2025-09-04,120843,SIP,44398,Punjab,Chandigarh,T30,18-25,Male,4.2,UPI,Pending
+INV004498,2025-09-04,149322,Lumpsum,38109,Punjab,Chandigarh,T30,26-35,Male,6.7,Net Banking,Pending
+INV004833,2025-09-04,119120,Lumpsum,437811,Madhya Pradesh,Bhopal,B30,26-35,Female,16.5,Cheque,Pending
+INV004840,2025-10-04,120507,Lumpsum,373299,Maharashtra,Pune,T30,18-25,Male,6.5,Mandate,Pending
+INV001804,2025-10-04,102886,Lumpsum,463602,Punjab,Amritsar,B30,26-35,Male,20.1,Net Banking,Pending
+INV001375,2025-10-04,119094,SIP,2141,Haryana,Gurugram,T30,18-25,Male,6.3,Mandate,Pending
+INV004677,2025-10-04,125497,Lumpsum,382161,Punjab,Amritsar,B30,26-35,Male,6.2,UPI,Pending
+INV003487,2025-11-04,100025,Redemption,456349,Gujarat,Ahmedabad,T30,26-35,Female,12.0,Mandate,Pending
+INV000510,2025-11-04,149322,Lumpsum,166794,West Bengal,Kolkata,T30,46-55,Male,55.0,Net Banking,Pending
+INV001413,2025-11-04,120505,SIP,50745,Karnataka,Bangalore,T30,36-45,Male,41.8,Mandate,Pending
+INV001641,2025-11-04,102886,Redemption,339374,Haryana,Faridabad,B30,26-35,Male,15.4,UPI,Pending
+INV002656,2025-11-04,125497,Lumpsum,198657,Tamil Nadu,Coimbatore,B30,26-35,Male,9.6,Net Banking,Pending
+INV003759,2025-11-04,149324,Redemption,28582,Haryana,Gurugram,T30,26-35,Male,6.1,Net Banking,Pending
+INV001299,2025-11-04,125498,SIP,1190,Haryana,Faridabad,B30,26-35,Male,19.9,Net Banking,Pending
+INV003977,2025-12-04,101207,SIP,29445,Rajasthan,Udaipur,B30,46-55,Male,77.8,Cheque,Pending
+INV003130,2025-12-04,100033,Redemption,127921,West Bengal,Kolkata,T30,18-25,Male,5.6,Mandate,Pending
+INV002912,2025-12-04,101208,SIP,1087,Maharashtra,Mumbai,T30,26-35,Female,23.6,UPI,Pending
+INV004492,2025-12-04,119552,SIP,5975,Madhya Pradesh,Bhopal,B30,26-35,Male,18.6,Mandate,Pending
+INV003538,2025-01-05,120506,Lumpsum,122733,Telangana,Hyderabad,T30,26-35,Male,14.4,Net Banking,Pending
+INV003745,2025-01-05,119551,Lumpsum,432376,West Bengal,Kolkata,T30,36-45,Male,17.8,Mandate,Pending
+INV003602,2025-01-05,119120,Redemption,116886,Maharashtra,Nashik,B30,46-55,Male,75.4,Cheque,Pending
+INV003769,2025-01-05,119599,SIP,8539,Gujarat,Ahmedabad,T30,46-55,Female,74.8,Mandate,Pending
+INV003473,2025-01-05,120504,SIP,7274,Telangana,Hyderabad,T30,26-35,Male,16.5,Cheque,Pending
+INV000234,2025-02-05,120507,SIP,844,Tamil Nadu,Coimbatore,B30,26-35,Male,23.8,Cheque,Pending
+INV004118,2025-02-05,148567,SIP,2214,Punjab,Chandigarh,T30,36-45,Male,26.2,Mandate,Pending
+INV003825,2025-02-05,119092,SIP,469,Telangana,Hyderabad,T30,56+,Male,69.6,Net Banking,Pending
+INV004223,2025-02-05,119552,SIP,496,Uttar Pradesh,Agra,B30,36-45,Female,49.3,Net Banking,Pending
+INV002443,2025-02-05,119551,SIP,2279,Telangana,Hyderabad,T30,36-45,Male,57.0,Net Banking,Pending
+INV004868,2025-02-05,118632,SIP,25274,Karnataka,Bangalore,T30,36-45,Male,49.4,Net Banking,Pending
+INV001314,2025-02-05,148568,SIP,8267,Gujarat,Ahmedabad,T30,26-35,Female,19.2,UPI,Pending
+INV001488,2025-03-05,102886,SIP,5471,Punjab,Chandigarh,T30,18-25,Female,5.2,UPI,Pending
+INV004337,2025-03-05,125497,Lumpsum,383046,Delhi,Noida,T30,18-25,Male,4.0,Net Banking,Pending
+INV002622,2025-03-05,119093,SIP,1718,Karnataka,Mysore,B30,18-25,Female,4.0,Cheque,Pending
+INV003898,2025-04-05,119094,Lumpsum,320055,Madhya Pradesh,Indore,T30,26-35,Male,6.2,Net Banking,Pending
+INV000910,2025-04-05,120504,SIP,2464,Madhya Pradesh,Indore,T30,46-55,Male,58.8,UPI,Pending
+INV004191,2025-04-05,119095,SIP,2554,Maharashtra,Nashik,B30,26-35,Female,19.5,UPI,Pending
+INV004807,2025-04-05,125497,SIP,4418,Maharashtra,Mumbai,T30,36-45,Male,31.4,Mandate,Pending
+INV000691,2025-04-05,119093,Redemption,565250,Tamil Nadu,Chennai,T30,18-25,Female,7.8,Cheque,Pending
+INV000188,2025-04-05,101206,Lumpsum,281628,Tamil Nadu,Coimbatore,B30,46-55,Male,79.0,Cheque,Pending
+INV002370,2025-05-05,118632,SIP,44139,Delhi,Noida,T30,26-35,Male,16.6,Cheque,Pending
+INV001238,2025-05-05,100025,Redemption,4688,Haryana,Gurugram,T30,26-35,Male,17.9,Mandate,Pending
+INV002793,2025-05-05,101207,SIP,7499,Madhya Pradesh,Bhopal,B30,36-45,Male,54.3,Mandate,Pending
+INV003458,2025-05-05,119095,SIP,1122,Gujarat,Surat,T30,36-45,Male,21.3,UPI,Pending
+INV004472,2025-05-05,119092,SIP,2022,West Bengal,Kolkata,T30,26-35,Female,19.1,Net Banking,Pending
+INV001406,2025-05-05,120844,SIP,958,Telangana,Hyderabad,T30,46-55,Male,86.0,Mandate,Pending
+INV001227,2025-05-05,149322,Redemption,170138,Tamil Nadu,Coimbatore,B30,36-45,Male,58.3,Net Banking,Pending
+INV003586,2025-05-05,102886,SIP,2103,Haryana,Faridabad,B30,46-55,Male,68.9,Mandate,Pending
+INV003222,2025-06-05,148569,Lumpsum,236002,Punjab,Amritsar,B30,56+,Female,11.7,Mandate,Pending
+INV002315,2025-06-05,120505,SIP,13048,Haryana,Faridabad,B30,18-25,Male,6.4,Mandate,Pending
+INV004233,2025-06-05,119120,Lumpsum,336439,Maharashtra,Nashik,B30,26-35,Female,8.7,UPI,Pending
+INV003655,2025-06-05,119552,SIP,4975,Madhya Pradesh,Bhopal,B30,36-45,Female,24.9,Mandate,Pending
+INV003661,2025-06-05,119120,SIP,1095,Delhi,Noida,T30,18-25,Female,6.4,Net Banking,Pending
+INV000229,2025-06-05,125497,SIP,1860,Punjab,Amritsar,B30,26-35,Male,11.0,Cheque,Pending
+INV003242,2025-06-05,119599,SIP,8483,Punjab,Chandigarh,T30,26-35,Female,18.1,Mandate,Pending
+INV001836,2025-07-05,118635,Lumpsum,10818,Uttar Pradesh,Agra,B30,26-35,Male,17.4,Mandate,Pending
+INV002088,2025-07-05,120504,Lumpsum,223544,Rajasthan,Jaipur,T30,46-55,Female,43.7,Net Banking,Pending
+INV001096,2025-07-05,120841,Redemption,407572,Punjab,Chandigarh,T30,26-35,Male,24.5,UPI,Pending
+INV003260,2025-07-05,125498,SIP,2194,Madhya Pradesh,Indore,T30,18-25,Male,7.9,UPI,Pending
+INV000532,2025-08-05,120506,Redemption,9648,Madhya Pradesh,Bhopal,B30,26-35,Male,9.0,Cheque,Pending
+INV003942,2025-08-05,100033,Lumpsum,57036,Haryana,Faridabad,B30,26-35,Female,23.3,Mandate,Pending
+INV001162,2025-08-05,149322,Lumpsum,61668,Gujarat,Surat,T30,46-55,Female,90.5,UPI,Pending
+INV001345,2025-09-05,119598,SIP,2991,Tamil Nadu,Coimbatore,B30,26-35,Male,17.3,Net Banking,Pending
+INV002804,2025-09-05,119599,SIP,20432,Madhya Pradesh,Indore,T30,36-45,Male,39.9,Net Banking,Pending
+INV000211,2025-09-05,120841,Redemption,119430,Punjab,Chandigarh,T30,26-35,Male,17.0,UPI,Pending
+INV004854,2025-09-05,149322,SIP,23928,Rajasthan,Udaipur,B30,18-25,Female,3.5,Net Banking,Pending
+INV003788,2025-09-05,100033,SIP,3402,Tamil Nadu,Chennai,T30,18-25,Male,3.1,Cheque,Pending
+INV001871,2025-09-05,101206,Lumpsum,139128,Delhi,Gurugram,T30,56+,Male,13.9,UPI,Pending
+INV003034,2025-09-05,125498,SIP,876,Tamil Nadu,Chennai,T30,26-35,Male,7.2,Net Banking,Pending
+INV003033,2025-10-05,120504,SIP,11423,Gujarat,Ahmedabad,T30,36-45,Male,17.3,UPI,Pending
+INV002668,2025-10-05,119599,Lumpsum,19480,Delhi,Gurugram,T30,26-35,Male,9.8,Net Banking,Pending
+INV000194,2025-10-05,118636,Redemption,47546,Maharashtra,Pune,T30,36-45,Male,21.6,Cheque,Pending
+INV000075,2025-10-05,148568,SIP,5118,Madhya Pradesh,Bhopal,B30,36-45,Male,27.2,Mandate,Pending
+INV000282,2025-10-05,119093,SIP,2621,Uttar Pradesh,Agra,B30,36-45,Female,55.7,UPI,Pending
+INV001192,2025-10-05,102886,SIP,2609,Telangana,Hyderabad,T30,26-35,Male,8.1,Net Banking,Pending
+INV003119,2025-10-05,119551,Lumpsum,313022,Karnataka,Bangalore,T30,18-25,Female,4.6,Mandate,Pending
+INV004253,2025-10-05,149322,SIP,1912,Rajasthan,Udaipur,B30,36-45,Male,42.3,Cheque,Pending
+INV004248,2025-10-05,119552,Lumpsum,514752,West Bengal,Kolkata,T30,46-55,Male,89.3,UPI,Pending
+INV003857,2025-10-05,118633,SIP,1038,Madhya Pradesh,Indore,T30,18-25,Male,3.8,Net Banking,Pending
+INV001725,2025-11-05,120507,Redemption,17226,Tamil Nadu,Coimbatore,B30,36-45,Male,30.0,UPI,Pending
+INV003658,2025-11-05,102887,SIP,920,West Bengal,Kolkata,T30,26-35,Male,6.3,Cheque,Pending
+INV004910,2025-11-05,100033,SIP,5038,Karnataka,Mysore,B30,26-35,Female,22.7,UPI,Pending
+INV004914,2025-11-05,102887,Lumpsum,410595,Karnataka,Mysore,B30,26-35,Female,13.4,Cheque,Pending
+INV002553,2025-11-05,119095,Lumpsum,88038,Gujarat,Ahmedabad,T30,36-45,Female,47.8,UPI,Pending
+INV004758,2025-11-05,125497,SIP,2048,Punjab,Amritsar,B30,18-25,Female,4.4,Cheque,Pending
+INV004267,2025-12-05,102886,SIP,9976,Gujarat,Surat,T30,46-55,Male,99.7,Mandate,Pending
+INV000919,2025-12-05,118635,SIP,6098,Telangana,Hyderabad,T30,46-55,Male,49.7,Cheque,Pending
+INV003602,2025-12-05,125497,SIP,461,Maharashtra,Nashik,B30,46-55,Male,75.4,Cheque,Pending
+INV000469,2025-12-05,149324,Lumpsum,204624,Tamil Nadu,Coimbatore,B30,18-25,Male,4.7,Mandate,Pending
