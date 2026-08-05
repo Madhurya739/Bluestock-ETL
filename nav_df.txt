@@ -1,0 +1,1 @@
+nav_df = pd.read_csv(r"C:\Users\srisa\project_root\02_nav_history.csv", parse_dates=["date"])

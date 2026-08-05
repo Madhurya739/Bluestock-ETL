@@ -1,0 +1,13 @@
+import os
+
+# Create the folder if it doesn't exist
+os.makedirs("charts", exist_ok=True)
+
+# Now save the chart
+plt.savefig("charts/sector_allocation_donut.png", dpi=300, bbox_inches="tight")
+plt.show()
+
+
+O/p:
+
+<Figure size 640x480 with 0 Axes>

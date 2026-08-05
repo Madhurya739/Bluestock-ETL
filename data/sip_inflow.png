@@ -1,0 +1,5 @@
+fig = px.line(sip_df, x="Month", y="SIP", title="Monthly SIP Inflows (2022–2025)")
+fig.add_annotation(x="2025-12-01", y=31002,
+                   text="₹31,002 Cr Peak", showarrow=True, arrowhead=2)
+fig.show()
+fig.write_image("sip_inflow.png")
