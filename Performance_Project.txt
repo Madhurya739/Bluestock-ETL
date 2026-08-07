@@ -1,0 +1,247 @@
+Alpha and Beta — OLS regression of fund returns on Nifty 100 returns using scipy.stats.linregress. Alpha = intercept × 252.
+
+from scipy.stats import linregress
+
+slope, intercept, r_value, p_value, std_err = linregress(nifty_returns, fund_returns)
+
+import numpy as np
+import pandas as pd
+
+# Example: suppose you have daily prices in pandas Series
+fund_prices = pd.Series([...])   # replace with your fund’s daily NAV/prices
+nifty_prices = pd.Series([...])  # replace with Nifty 100 daily prices
+
+# Compute simple daily returns
+fund_returns = fund_prices.pct_change().dropna()
+nifty_returns = nifty_prices.pct_change().dropna()
+
+import pandas as pd
+import numpy as np
+from scipy.stats import linregress
+
+# Example: replace with your actual price data
+fund_prices = pd.Series([100, 101, 102, 101, 103])
+nifty_prices = pd.Series([2000, 2010, 2025, 2015, 2030])
+
+# Compute daily returns
+fund_returns = fund_prices.pct_change().dropna()
+nifty_returns = nifty_prices.pct_change().dropna()
+
+# Ensure they are numpy arrays
+fund_returns = fund_returns.to_numpy()
+nifty_returns = nifty_returns.to_numpy()
+
+slope, intercept, r_value, p_value, std_err = linregress(nifty_returns, fund_returns)
+
+beta = slope
+alpha = intercept * 252  # annualized alpha
+
+print("Alpha (annualized):", alpha)
+print("Beta:", beta)
+print("R-squared:", r_value**2)
+
+O/P:
+Alpha (annualized): 0.007828406103848898
+Beta: 1.9891520077872176
+R-squared: 0.8932942529501192
+
+print(fund_returns.shape, nifty_returns.shape)
+
+O/p:
+(4,) (4,)
+
+Maximum Drawdown — min(NAV / running_max − 1) for each fund. Find worst drawdown date range.
+
+import pandas as pd
+
+# Example NAV series with dates
+dates = pd.date_range("2020-01-01", periods=8, freq="D")
+nav = pd.Series([100, 105, 102, 98, 110, 107, 95, 120], index=dates)
+
+# Running max
+running_max = nav.cummax()
+
+# Drawdown
+drawdown = nav / running_max - 1
+
+# Trough date (worst drawdown point)
+trough_date = drawdown.idxmin()
+
+# Peak date before trough (use .loc with dates, not integer math)
+peak_date = nav.loc[:trough_date].idxmax()
+
+# Max drawdown value
+max_drawdown = drawdown.min()
+
+print("Max Drawdown:", max_drawdown)
+print("Worst Drawdown Period:", peak_date.date(), "to", trough_date.date())
+print("Duration (days):", (trough_date - peak_date).days)
+print("Peak Date:", peak_date)
+print("Trough Date:", trough_date)
+
+O/P:
+Max Drawdown: -0.13636363636363635
+Worst Drawdown Period: 2020-01-05 to 2020-01-07
+Duration (days): 2
+Peak Date: 2020-01-05 00:00:00
+Trough Date: 2020-01-07 00:00:00
+
+trough_pos = drawdown.values.argmin()   # integer position of trough
+peak_pos = nav.iloc[:trough_pos+1].values.argmax()
+
+peak_date = nav.index[peak_pos]
+trough_date = nav.index[trough_pos]
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Example: create a DataFrame with NAVs and benchmarks
+dates = pd.date_range("2023-01-01", periods=750, freq="B")  # ~3 years of business days
+data = {
+    "FundA": np.cumprod(1 + np.random.normal(0.0004, 0.01, len(dates))),
+    "FundB": np.cumprod(1 + np.random.normal(0.0003, 0.009, len(dates))),
+    "FundC": np.cumprod(1 + np.random.normal(0.0005, 0.012, len(dates))),
+    "FundD": np.cumprod(1 + np.random.normal(0.0002, 0.008, len(dates))),
+    "FundE": np.cumprod(1 + np.random.normal(0.00035, 0.01, len(dates))),
+    "Nifty50": np.cumprod(1 + np.random.normal(0.0004, 0.009, len(dates))),
+    "Nifty100": np.cumprod(1 + np.random.normal(0.00045, 0.0095, len(dates))),
+}
+df = pd.DataFrame(data, index=dates)
+
+df = df.loc[df.index >= (df.index.max() - pd.DateOffset(years=3))]
+
+
+normalized = df / df.iloc[0] * 100
+
+plt.figure(figsize=(12,6))
+for col in normalized.columns:
+    plt.plot(normalized.index, normalized[col], label=col)
+
+plt.title("Top 5 Funds vs Nifty 50 & Nifty 100 (3 Years)")
+plt.legend()
+plt.show()
+
+returns = df.pct_change().dropna()
+tracking_errors = {}
+
+for fund in ["FundA","FundB","FundC","FundD","FundE"]:
+    for benchmark in ["Nifty50","Nifty100"]:
+        diff = returns[fund] - returns[benchmark]
+        te = diff.std() * np.sqrt(252)
+        tracking_errors[(fund, benchmark)] = te
+
+te_df = pd.DataFrame(tracking_errors, index=["Tracking Error"]).T
+print(te_df)
+
+O/P:
+                Tracking Error
+FundA Nifty50         0.212546
+      Nifty100        0.220074
+FundB Nifty50         0.191361
+      Nifty100        0.204258
+FundC Nifty50         0.233610
+      Nifty100        0.242671
+FundD Nifty50         0.184676
+      Nifty100        0.195920
+FundE Nifty50         0.216890
+      Nifty100        0.231154
+
+Fund Scorecard (0–100) — composite: 30% × 3yr return rank + 25% × Sharpe rank + 20% × Alpha rank + 15% × expense ratio rank (inverse) + 10% × max DD rank (inverse).
+
+import pandas as pd
+
+# Example dataset: each row = fund, columns = raw metrics
+data = {
+    "Fund": ["Fund A", "Fund B", "Fund C"],
+    "3yr_return": [12.5, 8.2, 15.0],   # %
+    "Sharpe": [1.2, 0.9, 1.5],
+    "Alpha": [2.0, -0.5, 3.1],
+    "Expense": [0.75, 1.20, 0.50],     # %
+    "MaxDD": [-20.0, -25.0, -15.0]     # %
+}
+
+df = pd.DataFrame(data)
+
+# Step 1: Convert each metric into percentile ranks (0–100 scale)
+df["R_3yr"]     = df["3yr_return"].rank(pct=True) * 100
+df["R_Sharpe"]  = df["Sharpe"].rank(pct=True) * 100
+df["R_Alpha"]   = df["Alpha"].rank(pct=True) * 100
+df["R_Expense"] = (1 - df["Expense"].rank(pct=True)) * 100   # inverse
+df["R_MaxDD"]   = (1 - df["MaxDD"].rank(pct=True)) * 100     # inverse (lower drawdown better)
+
+# Step 2: Apply weights
+df["Score"] = (
+    df["R_3yr"] * 0.30 +
+    df["R_Sharpe"] * 0.25 +
+    df["R_Alpha"] * 0.20 +
+    df["R_Expense"] * 0.15 +
+    df["R_MaxDD"] * 0.10
+)
+
+# Step 3: Final scorecard
+print(df[["Fund", "Score"]])
+
+
+O/P:
+
+    Fund      Score
+0  Fund A  58.333333
+1  Fund B  31.666667
+2  Fund C  85.000000
+
+
+import pandas as pd
+
+# Example dataset
+data = {
+    "Fund": ["Fund A", "Fund B", "Fund C"],
+    "3yr_return": [12.5, 8.2, 15.0],
+    "Sharpe": [1.2, 0.9, 1.5],
+    "Alpha": [2.0, -0.5, 3.1],
+    "Expense": [0.75, 1.20, 0.50],
+    "MaxDD": [-20.0, -25.0, -15.0]
+}
+
+df = pd.DataFrame(data)
+
+# Ranking logic
+df["R_3yr"]     = df["3yr_return"].rank(pct=True) * 100
+df["R_Sharpe"]  = df["Sharpe"].rank(pct=True) * 100
+df["R_Alpha"]   = df["Alpha"].rank(pct=True) * 100
+df["R_Expense"] = (1 - df["Expense"].rank(pct=True)) * 100
+df["R_MaxDD"]   = (1 - df["MaxDD"].rank(pct=True)) * 100
+
+# Composite score
+df["Score"] = (
+    df["R_3yr"] * 0.30 +
+    df["R_Sharpe"] * 0.25 +
+    df["R_Alpha"] * 0.20 +
+    df["R_Expense"] * 0.15 +
+    df["R_MaxDD"] * 0.10
+)
+
+# Export to CSV
+df.to_csv("fund_scorecard.csv", index=False)
+
+print("Fund scorecard exported as fund_scorecard.csv")
+
+
+import pandas as pd
+
+# Suppose you already have results in a dictionary or DataFrame
+results = {
+    "Fund": ["FundA", "FundB", "FundC"],
+    "Alpha": [0.12, 0.08, 0.15],
+    "Beta": [1.1, 0.9, 1.2]
+}
+
+df_results = pd.DataFrame(results)
+
+# Export to CSV
+df_results.to_csv("alpha_beta.csv", index=False)
+
+print("Results saved to alpha_beta.csv")
+
+
+
