@@ -1,0 +1,7 @@
+{
+  "name": "Bluestock Theme",
+  "dataColors": ["#004080", "#0073e6", "#66b2ff", "#99ccff", "#cce6ff"],
+  "background": "#ffffff",
+  "foreground": "#004080",
+  "tableAccent": "#0073e6"
+}
