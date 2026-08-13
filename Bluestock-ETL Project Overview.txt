@@ -1,0 +1,111 @@
+Bluestock-ETL: Project Overview
+•
+BlueStock Internship Project Creation
+•
+Financial ETL and analytics workflow
+•
+Data pipeline to reporting outputs
+2
+Agenda
+•
+Repository overview and goals
+•
+Source data and ingestion flow
+•
+Transformation and validation steps
+•
+Storage, analysis, and dashboard outputs
+3
+Repository Snapshot
+•
+GitHub project contains CSVs, Python scripts, notebooks
+•
+Includes dashboard files and generated charts
+•
+Supports fund, NAV, investor, and performance analysis
+4
+Data Sources and Inputs
+•
+Fund master and NAV history datasets
+•
+SIP, category, and benchmark data
+•
+Investor transactions and portfolio holdings
+•
+Scheme performance and ratio files
+5
+Data Ingestion Flow
+•
+Read CSV, Excel, and supporting files
+•
+Standardize filenames and input structure
+•
+Load raw data into staging layer
+•
+Log missing or invalid records
+6
+Transformation Pipeline
+•
+Clean nulls, types, and duplicates
+•
+Validate codes and business rules
+•
+Normalize metrics across datasets
+•
+Prepare analysis-ready tables
+7
+ETL Dataflow Diagram
+•
+Raw files enter staged processing
+•
+Cleaning scripts transform source records
+•
+Curated tables feed analytics layer
+•
+Outputs power charts and dashboard views
+8
+Storage and Schema Layer
+•
+SQLite database used for structured storage
+•
+SQL script defines tables and relationships
+•
+Persistent layer supports repeatable analysis
+•
+Enables faster query-based reporting
+9
+Analytics and Calculations
+•
+Compute CAGR, alpha, beta, and ratios
+•
+Rank schemes using Sharpe and Sortino
+•
+Analyze fund correlation and returns
+•
+Derive investor and sector insights
+10
+Dashboard and Visual Outputs
+•
+Power BI and spreadsheet outputs summarize insights
+•
+Charts include heatmaps, trends, and rankings
+•
+Dashboard supports investor and fund exploration
+•
+Visuals translate pipeline results into decisions
+11
+Workflow Summary
+•
+Ingest → clean → validate → store
+•
+Analyze → visualize → report
+•
+Modular scripts support repeatable updates
+12
+Conclusion and Key Takeaways
+•
+Bluestock-ETL turns raw finance files into insights
+•
+Modular ETL improves reliability and reuse
+•
+Dashboards make complex data understandable

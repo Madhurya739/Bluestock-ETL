@@ -1,0 +1,36 @@
+import pandas as pd
+
+# Load your NAV data
+nav = pd.read_excel("nav.csv.xlsx")
+
+# Ensure date column is datetime
+nav['Date'] = pd.to_datetime(nav['Date'])
+
+# Sort by scheme and date
+nav = nav.sort_values(['Scheme Name','Date'])
+
+# Compute daily returns per scheme
+nav['Return'] = nav.groupby('Scheme Name')['NAV'].pct_change()
+
+var_95 = nav.groupby('Scheme Name')['Return'].quantile(0.05)
+
+
+cvar_95 = (
+    nav.groupby('Scheme Name')
+    .apply(lambda x: x.loc[x['Return'] <= x['Return'].quantile(0.05), 'Return'].mean())
+)
+
+
+risk_metrics = pd.DataFrame({
+    'VaR_95': var_95,
+    'CVaR_95': cvar_95
+})
+print(risk_metrics)
+
+o/p:
+
+                  VaR_95   CVaR_95
+Scheme Name                       
+HDFC Top 100    0.001094  0.001094
+ICICI Bluechip  0.002099  0.002099
+SBI Bluechip    0.001769  0.001769
